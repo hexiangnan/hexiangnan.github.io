@@ -1,0 +1,1421 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Search and filter selected publications by Xiangnan He.">
+  <title>Xiangnan He | Publications</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="publications.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="page header-inner">
+      <a class="site-name" href="index.html">Xiangnan He</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="publications.html" aria-current="page">Publications</a>
+        <a href="teaching.html">Teaching</a>
+        <a href="https://data-science.ustc.edu.cn/_upload/tpl/15/04/5380/template5380/people.htm">Group</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page inner-page" id="main">
+    <div class="page-intro">
+      <h1>Publications</h1>
+      <p>Selected publications. See also <a href="https://scholar.google.com/citations?user=X45Go24AAAAJ">Google Scholar</a> and <a href="https://data-science.ustc.edu.cn/_upload/tpl/15/04/5380/template5380/publication.htm">LDS publications</a>.</p>
+    </div>
+
+    <form class="filters" id="publication-filters" role="search" aria-label="Filter publications" hidden>
+      <div class="filter-field">
+        <label for="search">Search</label>
+        <input id="search" type="search" placeholder="Title, author, or keyword">
+      </div>
+      <div class="filter-field">
+        <label for="topic">Topic</label>
+        <select id="topic"><option value="">All topics</option></select>
+      </div>
+      <div class="filter-field">
+        <label for="year">Year</label>
+        <select id="year"><option value="">All years</option></select>
+      </div>
+      <div class="filter-field">
+        <label for="venue">Venue</label>
+        <select id="venue"><option value="">All venues</option></select>
+      </div>
+      <button type="reset">Clear filters</button>
+    </form>
+    <p class="filter-status" id="filter-status" role="status" aria-atomic="true"></p>
+
+    <!-- Add each new paper to its year section with a data-venue value. Put each topic in its own span inside .entry-topics. -->
+    <section class="publication-year" data-year="2026" aria-labelledby="year-2026">
+      <h2 id="year-2026">2026</h2>
+      <ul class="entry-list">
+        <li data-venue="Preprint">
+          <h3>Beyond Adversaries: Increasingly Capable Agents Reshape Agent Safety</h3>
+          <p class="authors">Houcheng Jiang, <strong>Xiangnan He</strong>*, Junfeng Fang, Moxin Li, Haihan Shi, Xiaohan Ren, Yuyan Zhang, Zherong Zhang, Nachuan Chen, Guoqing Yu, Xiangyu Cheng, Jinghua Piao, Fuli Feng, Xiang Wang, Keke Gai, Yong Li &amp; Wenjie Wang*</p>
+          <p class="entry-meta">Preprint · November 2026</p>
+          <p class="entry-links"><a href="https://www.alphaxiv.org/abs/2611.increasingly-capable-agents-safety.pdf">PDF</a></p>
+          <p class="entry-topics"><span>LLMs &amp; Agents</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="SIGIR">
+          <h3>Beyond Static Best-of-N: Bayesian List-wise Alignment for LLM-based Recommendation</h3>
+          <p class="authors">Ruijun Chen, Chongming Gao, Jiawei Chen, Weiqin Yang &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">SIGIR 2026 · Corresponding author</p>
+          <p class="entry-links"><a href="papers/sigir26-BLADE.pdf">PDF</a> <a href="https://github.com/RegionCh/BLADE">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>LLMs &amp; Agents</span></p>
+        </li>
+        <li data-venue="SIGIR">
+          <h3>AlpsBench: An LLM Personalization Benchmark for Real-Dialogue Memorization and Preference Alignment</h3>
+          <p class="authors">Jianfei Xiao, Xiang Yu, Chengbing Wang, Wuqiang Zheng, Xinyu Lin, Kaining Liu, Hongxun Ding, Yang Zhang, Wenjie Wang, Fuli Feng &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">SIGIR 2026 · Corresponding author</p>
+          <p class="entry-links"><a href="papers/sigir26-AlpsBench.pdf">PDF</a> <a href="https://misshsiaoo.github.io/Alps_Bench/">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>LLMs &amp; Agents</span></p>
+        </li>
+        <li data-venue="KDD">
+          <h3>Uncertainty-aware Generative Recommendation</h3>
+          <p class="authors">Chenxiao Fan, Chongming Gao, Yaxin Gong, Haoyan Liu, Fuli Feng &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">KDD 2026 (Accept rate: 18.5%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/kdd26-UGR.pdf">PDF</a> <a href="https://github.com/cxfann/UGR">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="ACL">
+          <h3>Mitigating Hallucinations in Large Vision-Language Models without Performance Degradation</h3>
+          <p class="authors">Xingyu Zhu, Junfeng Fang, Shuo Wang, Beier Zhu, Zhicai Wang, Yonghui Yang &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">ACL 2026 · Corresponding author</p>
+          <p class="entry-links"><a href="papers/acl26-MPD.pdf">PDF</a> <a href="https://github.com/zhuhsingyuu/MPD">Code</a></p>
+          <p class="entry-topics"><span>LLMs &amp; Agents</span> <span>Vision &amp; Multimodal AI</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="ACL">
+          <h3>AJ-Bench: Benchmarking Agent-as-a-Judge for Environment-Aware Evaluation</h3>
+          <p class="authors">Wentao Shi, Yu Wang, Yuyang Zhao, Yuxin Chen, Fuli Feng, Xueyuan Hao, Xi Su, Qi GU, Hui Su, Xunliang Cai &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">ACL 2026 · Corresponding author</p>
+          <p class="entry-links"><a href="papers/acl26-AJBench.pdf">PDF</a> <a href="https://aj-bench.github.io/">Code</a></p>
+          <p class="entry-topics"><span>LLMs &amp; Agents</span></p>
+        </li>
+        <li data-venue="ACL">
+          <h3>Efficient Multi-Agent System Training with Data Influence-Oriented Tree Search</h3>
+          <p class="authors">Wentao Shi, Zichun Yu, Fuli Feng &amp; <strong>Xiangnan He</strong> &amp; Chenyan Xiong</p>
+          <p class="entry-meta">ACL 2026</p>
+          <p class="entry-links"><a href="papers/acl26-MPD.pdf">PDF</a> <a href="https://github.com/swt-user/DITS">Code</a></p>
+          <p class="entry-topics"><span>LLMs &amp; Agents</span></p>
+        </li>
+        <li data-venue="ICML">
+          <h3>Contrastive Weak-to-Strong Generalization</h3>
+          <p class="authors">Houcheng Jiang, Junfeng Fang, Jiaxin Wu, Tianyu Zhang, Chen Gao, Xiang Wang, <strong>Xiangnan He</strong>* &amp; Yang Deng</p>
+          <p class="entry-meta">ICML 2026 (Accept rate: 26.6%) · Corresponding author</p>
+          <p class="entry-links"><a href="https://proceedings.mlr.press/v306/jiang26j.html">Paper</a> <a href="https://github.com/jianghoucheng/ConG">Code</a></p>
+          <p class="entry-topics"><span>LLMs &amp; Agents</span> <span>Machine Learning</span></p>
+        </li>
+        <li data-venue="ICML">
+          <h3>Enhancing Multi-Modal LLMs Reasoning via Difficulty-Aware Group Normalization</h3>
+          <p class="authors">Jinghan Li, Junfeng Fang, Jinda Lu, Yuan Wang, Xiaoyan Guo, Tianyu Zhang, Xiang Wang &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">ICML 2026 (Accept rate: 26.6%) · Corresponding author</p>
+          <p class="entry-links"><a href="https://proceedings.mlr.press/v306/li26ap.html">Paper</a> <a href="https://github.com/NashChennc/NExTGuard">Code</a></p>
+          <p class="entry-topics"><span>LLMs &amp; Agents</span> <span>Vision &amp; Multimodal AI</span></p>
+        </li>
+        <li data-venue="ICML">
+          <h3>NExT-Guard: Streaming Safeguard without Token-Level Labels</h3>
+          <p class="authors">Junfeng Fang, Nachuan Chen, Houcheng Jiang, Dan Zhang, <strong>Xiangnan He</strong>*, Tat-Seng Chua &amp; Xiang Wang</p>
+          <p class="entry-meta">ICML 2026 (Accept rate: 26.6%) · Corresponding author</p>
+          <p class="entry-links"><a href="https://proceedings.mlr.press/v306/fang26a.html">Paper</a> <a href="https://github.com/NashChennc/NExTGuard">Code</a></p>
+          <p class="entry-topics"><span>LLMs &amp; Agents</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="ICLR">
+          <h3>GuardAlign: Test-time Safety Alignment in Multimodal Large Language Models</h3>
+          <p class="authors">Xingyu Zhu, Beier Zhu, Junfeng Fang, Shuo Wang, Yin Zhang, Xiang Wang &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">ICLR 2026 (Accept rate: 28%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/iclr26-GuardAlign.pdf">PDF</a> <a href="https://github.com/zhuhsingyuu/GuardAlign">Code</a></p>
+          <p class="entry-topics"><span>LLMs &amp; Agents</span> <span>Vision &amp; Multimodal AI</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="ICLR">
+          <h3>Look Carefully: Adaptive Visual Reinforcements in Multimodal Large Language Models for Hallucination Mitigation</h3>
+          <p class="authors">Xingyu Zhu, Kesen Zhao, Liang Yi, Shuo Wang, Zhicai Wang, Beier Zhu, Hanwang Zhang &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">ICLR 2026 (Accept rate: 28%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/iclr26-AIR.pdf">PDF</a> <a href="https://github.com/zhuhsingyuu/AIR">Code</a></p>
+          <p class="entry-topics"><span>LLMs &amp; Agents</span> <span>Vision &amp; Multimodal AI</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="ICLR">
+          <h3>Think-While-Generating: On-the-Fly Reasoning for Personalized Long-Form Generation</h3>
+          <p class="authors">Chengbing Wang, Yang Zhang, Wenjie Wang, Xiaoyan Zhao, Fuli Feng, <strong>Xiangnan He</strong>* &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">ICLR 2026 (Accept rate: 28%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/iclr26-FlyThinker.pdf">PDF</a> <a href="https://github.com/wcb0219-sketch/FlyThinker">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>LLMs &amp; Agents</span></p>
+        </li>
+        <li data-venue="ICLR">
+          <h3>Beyond Magnitude: Leveraging Direction of RLVR Updates for LLM Reasoning</h3>
+          <p class="authors">Kexin Huang, Haoming Meng, Junkang Wu, Jinda Lu, Chiyu Ma, Ziqian Chen, Xue Wang, Bolin Ding, Jiancan Wu, Xiang Wang, <strong>Xiangnan He</strong>*, Guoyin Wang &amp; Jingren Zhou</p>
+          <p class="entry-meta">ICLR 2026 (Accept rate: 28%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/iclr26-RLVR-Directions.pdf">PDF</a> <a href="https://github.com/Hesse73/RLVR-Directions">Code</a></p>
+          <p class="entry-topics"><span>LLMs &amp; Agents</span></p>
+        </li>
+        <li data-venue="ICLR">
+          <h3>DualEdit: Mitigating Safety Fallback in LLM Backdoor Editing via Affirmation-Refusal Regulation</h3>
+          <p class="authors">Houcheng Jiang, Zetong Zhao, Junfeng Fang, Haokai Ma, Ruipeng Wang, Xiang Wang, <strong>Xiangnan He</strong>* &amp; Yang Deng</p>
+          <p class="entry-meta">ICLR 2026 (Accept rate: 28%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/iclr26-DualEdit.pdf">PDF</a> <a href="https://github.com/zhaozetong/DualEdit">Code</a></p>
+          <p class="entry-topics"><span>LLMs &amp; Agents</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="ICLR">
+          <h3>Reinforced Latent Reasoning for LLM-based Recommendation</h3>
+          <p class="authors">Yang Zhang, Wenxin Xu, Xiaoyan Zhao, Wenjie Wang, Fuli Feng, <strong>Xiangnan He</strong> &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">ICLR 2026 (Accept rate: 28%)</p>
+          <p class="entry-links"><a href="papers/iclr26-LatentR.pdf">PDF</a> <a href="https://github.com/xuwenxinedu/R3">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>LLMs &amp; Agents</span></p>
+        </li>
+        <li data-venue="ICLR">
+          <h3>Quantile Advantage Estimation: Stabilizing RLVR for LLM Reasoning</h3>
+          <p class="authors">Junkang Wu, Kexin Huang, Jiancan Wu, An Zhang, Xiang Wang &amp; <strong>Xiangnan He</strong></p>
+          <p class="entry-meta">ICLR 2026 (Accept rate: 28%)</p>
+          <p class="entry-links"><a href="papers/iclr26-QAE.pdf">PDF</a> <a href="https://github.com/junkangwu/QAE">Code</a></p>
+          <p class="entry-topics"><span>LLMs &amp; Agents</span></p>
+        </li>
+        <li data-venue="CVPR">
+          <h3>Principled Steering via Null-space Projection for Jailbreak Defense in Vision-Language Models</h3>
+          <p class="authors">Xingyu Zhu, Beier Zhu, Shuo Wang, Junfeng Fang, Kesen Zhao, Hanwang Zhang &amp; <strong>Xiangnan He</strong></p>
+          <p class="entry-meta">CVPR 2026</p>
+          <p class="entry-links"><a href="papers/cvpr26-NullSteer.pdf">PDF</a> <a href="https://github.com/zhuhsingyuu/NullSteer">Code</a></p>
+          <p class="entry-topics"><span>LLMs &amp; Agents</span> <span>Vision &amp; Multimodal AI</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="TOIS">
+          <h3>Large Language Model Can Interpret Latent Space of Sequential Recommender</h3>
+          <p class="authors">Zhengyi Yang, Jiancan Wu, Yanchen Luo, Jizhi Zhang, Yancheng Yuan, An Zhang, Xiang Wang &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">ACM Transactions on Information Systems (TOIS 2026) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/tois26-RecInterpreter.pdf">PDF</a> <a href="https://github.com/YangZhengyi98/RecInterpreter">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>LLMs &amp; Agents</span> <span>Trustworthy AI</span></p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="publication-year" data-year="2025" aria-labelledby="year-2025">
+      <h2 id="year-2025">2025</h2>
+      <ul class="entry-list">
+        <li data-venue="NeurIPS">
+          <h3>RePO: Understanding Preference Learning Through ReLU-Based Optimization</h3>
+          <p class="authors">Junkang Wu, Kexin Huang, Xue Wang, Jinyang Gao, Bolin Ding, Jiancan Wu, <strong>Xiangnan He</strong>* &amp; Xiang Wang</p>
+          <p class="entry-meta">NeurIPS 2025 (Accept Rate: 24.52%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/nips25-RePO.pdf">PDF</a> <a href="https://github.com/junkangwu/RePO">Code</a></p>
+          <p class="entry-topics"><span>LLMs &amp; Agents</span></p>
+        </li>
+        <li data-venue="NeurIPS">
+          <h3>Less is More: Improving LLM Alignment via Preference Data Selection</h3>
+          <p class="authors">Xun Deng, Han Zhong, Rui Ai, Fuli Feng, Zheng Wang &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">NeurIPS 2025 (Accept Rate: 24.52%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/nips25-DPO-Data-Selection.pdf">PDF</a> <a href="https://github.com/xiangtanshi/DPO-Data-Selection">Code</a></p>
+          <p class="entry-topics"><span>LLMs &amp; Agents</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="CVPR">
+          <h3>Less is More: Precise, Fast, and Low-cost Concept Erasure in Value Space: Orthogonal Complement Matters</h3>
+          <p class="authors">Yuan Wang, Ouxiang Li, Tingting Mu, Yanbin Hao, Kuien Liu, Xiang Wang &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">CVPR 2025 (Accept rate: 22.1%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/cvpr25-AdaVD.pdf">PDF</a> <a href="https://github.com/WYuan1001/AdaVD">Code</a></p>
+          <p class="entry-topics"><span>LLMs &amp; Agents</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="ACL">
+          <h3>Personalized Generation In Large Model Era: A Survey</h3>
+          <p class="authors">Yiyan Xu, Jinghao Zhang, Alireza Salemi, Xinting Hu, Wenjie Wang, Fuli Feng, Hamed Zamani, <strong>Xiangnan He</strong> &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">ACL 2025 (Accept rate: 20.3%)</p>
+          <p class="entry-links"><a href="papers/acl25-survey-personalized-llm.pdf">PDF</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>LLMs &amp; Agents</span></p>
+        </li>
+        <li data-venue="ACL">
+          <h3>Customizing In-context Learning for Dynamic Interest Adaption in LLM-based Recommendation</h3>
+          <p class="authors">Keqin Bao, Ming Yan, Yang Zhang, Jizhi Zhang, Wenjie Wang, Fuli Feng &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">ACL 2025 (Accept rate: 16.7%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/acl25-RecICL.pdf">PDF</a> <a href="https://github.com/ym689/rec_icl">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>LLMs &amp; Agents</span></p>
+        </li>
+        <li data-venue="ICML">
+          <h3>DAMA: Data- and Model-aware Alignment of Multi-modal LLMs</h3>
+          <p class="authors">Jinda Lu, Junkang Wu, Jinghan Li, Xiaojun Jia, Shuo Wang, Yifan Zhang, Junfeng Fang, Xiang Wang &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">ICML 2025 (Accept Rate: 26.9%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/icml25-DAMA.pdf">PDF</a> <a href="https://github.com/injadlu/DAMA">Code</a></p>
+          <p class="entry-topics"><span>LLMs &amp; Agents</span> <span>Vision &amp; Multimodal AI</span></p>
+        </li>
+        <li data-venue="ICML">
+          <h3>AnyEdit: Edit Any Knowledge Encoded in Language Models</h3>
+          <p class="authors">Houcheng Jiang, Junfeng Fang, Ningyu Zhang, Mingyang Wan, Guojun Ma, Xiang Wang, <strong>Xiangnan He</strong>* &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">ICML 2025 (Accept Rate: 26.9%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/icml25-AnyEdit.pdf">PDF</a> <a href="https://github.com/jianghoucheng/AnyEdit">Code</a></p>
+          <p class="entry-topics"><span>LLMs &amp; Agents</span></p>
+        </li>
+        <li data-venue="ICML">
+          <h3>Larger or Smaller Reward Margins to Select Preferences for LLM Alignment?</h3>
+          <p class="authors">Kexin Huang, Junkang Wu, Ziqian Chen, Xue Wang, Jinyang Gao, Bolin Ding, Jiancan Wu, <strong>Xiangnan He</strong>* &amp; Xiang Wang</p>
+          <p class="entry-meta">ICML 2025 (Accept Rate: 26.9%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/icml25-Alignment-Potential.pdf">PDF</a> <a href="https://github.com/Hesse73/Alignment-Potential-Metric">Code</a></p>
+          <p class="entry-topics"><span>LLMs &amp; Agents</span></p>
+        </li>
+        <li data-venue="ICML">
+          <h3>AlphaDPO: Adaptive Reward Margin for Direct Preference Optimization</h3>
+          <p class="authors">Junkang Wu, Xue Wang, Zhengyi Yang, Jiancan Wu, Jinyang Gao, Bolin Ding, Xiang Wang &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">ICML 2025 (Accept Rate: 26.9%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/icml25-AlphaDPO.pdf">PDF</a> <a href="https://github.com/junkangwu/alpha-DPO">Code</a></p>
+          <p class="entry-topics"><span>LLMs &amp; Agents</span></p>
+        </li>
+        <li data-venue="SIGIR">
+          <h3>Agentic Feedback Loop Modeling Improves Recommendation and User Simulation</h3>
+          <p class="authors">Shihao Cai, Jizhi Zhang, Keqin Bao, Chongming Gao, Qifan Wang, Fuli Feng &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">SIGIR 2025 (Accept Rate: 21.5%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/sigir25-agent-rec.pdf">PDF</a> <a href="https://github.com/Lanyu0303/AFL">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>LLMs &amp; Agents</span></p>
+        </li>
+        <li data-venue="SIGIR">
+          <h3>Process-Supervised LLM Recommenders via Flow-guided Tuning</h3>
+          <p class="authors">Chongming Gao, Mengyao Gao, Chenxiao Fan, Shuai Yuan, Wentao Shi &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">SIGIR 2025 (Accept Rate: 21.5%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/sigir25-Flower.pdf">PDF</a> <a href="https://github.com/MrPeach0301/Flower">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>LLMs &amp; Agents</span></p>
+        </li>
+        <li data-venue="SIGIR">
+          <h3>Multi-Grained Patch Training for Efficient LLM-based Recommendation</h3>
+          <p class="authors">Jiayi Liao, Ruobing Xie, Sihang Li, Xiang Wang, Xingwu Sun, Zhanhui Kang &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">SIGIR 2025 (Accept Rate: 21.5%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/sigir25-PatchRec.pdf">PDF</a> <a href="https://github.com/ljy0ustc/PatchRec">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>LLMs &amp; Agents</span></p>
+        </li>
+        <li data-venue="SIGIR">
+          <h3>Addressing Missing Data Issue for Diffusion-based Recommendation</h3>
+          <p class="authors">Wenyu Mao, Zhengyi Yang, Jiancan Wu, Haozhe Liu, Yancheng Yuan, Xiang Wang &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">SIGIR 2025 (Accept Rate: 21.5%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/sigir25-diffusion-rec.pdf">PDF</a> <a href="https://github.com/maowenyu-11/TDM">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span></p>
+        </li>
+        <li data-venue="WWW">
+          <h3>Explainable and Efficient Editing for Large Language Models</h3>
+          <p class="authors">Tianyu Zhang, Junfeng Fang, Houcheng Jiang, Baolong Bi, Xiang Wang &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">WWW 2025 (Accept Rate: 19.8%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/www25-ECE.pdf">PDF</a> <a href="https://github.com/tianyuzhangterry/ECE">Code</a></p>
+          <p class="entry-topics"><span>LLMs &amp; Agents</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="WWW">
+          <h3>Personalized Image Generation with Large Multimodal Models</h3>
+          <p class="authors">Yiyan Xu, Wenjie Wang, Yang Zhang, Tang Biao, Peng Yan, Fuli Feng &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">WWW 2025 (Accept Rate: 19.8%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/www25-Pigeon.pdf">PDF</a> <a href="https://github.com/YiyanXu/Pigeon">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Vision &amp; Multimodal AI</span></p>
+        </li>
+        <li data-venue="WWW">
+          <h3>SPRec: Self-Play to Debias LLM-based Recommendation</h3>
+          <p class="authors">Chongming Gao, Ruijun Chen, Shuai Yuan, Kexin Huang, Yuanqing Yu &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">WWW 2025 (Accept Rate: 19.8%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/www25-SPRec.pdf">PDF</a> <a href="https://github.com/RegionCh/SPRec">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>LLMs &amp; Agents</span> <span>Causality &amp; Debiasing</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="ICLR">
+          <h3>AlphaEdit: Null-Space Constrained Model Editing for Language Models</h3>
+          <p class="authors">Junfeng Fang, Houcheng Jiang, Kun Wang, Yunshan Ma, Jie Shi, Xiang Wang, <strong>Xiangnan He</strong>* &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">ICLR (Accept Rate: 32.08%) · Corresponding author · <span class="distinction">Outstanding Paper Award</span></p>
+          <p class="entry-links"><a href="papers/iclr25-AlphaEdit.pdf">PDF</a> <a href="https://github.com/jianghoucheng/AlphaEdit">Code</a> <a href="papers/iclr25-AlphaEdit-slides.pptx">Slides</a></p>
+          <p class="entry-topics"><span>LLMs &amp; Agents</span></p>
+        </li>
+        <li data-venue="ICLR">
+          <h3>Unified Parameter-Efficient Unlearning for LLMs</h3>
+          <p class="authors">Chenlu Ding, Jiancan Wu, Yancheng Yuan, Jinda Lu, Kai Zhang, Alex Su, Xiang Wang &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">ICLR (Accept Rate: 32.08%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/iclr25-LLMEraser.pdf">PDF</a> <a href="https://github.com/oceanoceanna/LLMEraser">Code</a></p>
+          <p class="entry-topics"><span>LLMs &amp; Agents</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="ICLR">
+          <h3>Towards Robust Alignment of Language Models: Distributionally Robustifying Direct Preference Optimization</h3>
+          <p class="authors">Junkang Wu, Yuexiang Xie, Zhengyi Yang, Jiancan Wu, Jiawei Chen, Jinyang Gao, Bolin Ding, Xiang Wang &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">ICLR (Accept Rate: 32.08%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/iclr25-DrDPO.pdf">PDF</a> <a href="https://github.com/junkangwu/Dr_DPO">Code</a></p>
+          <p class="entry-topics"><span>LLMs &amp; Agents</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="TKDE">
+          <h3>CoLLM: Integrating Collaborative Embeddings Into Large Language Models for Recommendation</h3>
+          <p class="authors">Yang Zhang, Fuli Feng, Jizhi Zhang, Keqin Bao, Qifan Wang &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">IEEE Transactions on Knowledge and Data Engineering (TKDE 2025) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/tkde25-CoLLM.pdf">PDF</a> <a href="https://github.com/zyang1580/CoLLM">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>LLMs &amp; Agents</span></p>
+        </li>
+        <li data-venue="TKDE">
+          <h3>Exact and Efficient Unlearning for Large Language Model-based Recommendation</h3>
+          <p class="authors">Zhiyu Hu, Yang Zhang, Minghao Xiao, Wenjie Wang, Fuli Feng &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">IEEE Transactions on Knowledge and Data Engineering (TKDE 2025)</p>
+          <p class="entry-links"><a href="papers/tkde25-llmrec-unlearning.pdf">PDF</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>LLMs &amp; Agents</span> <span>Trustworthy AI</span></p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="publication-year" data-year="2024" aria-labelledby="year-2024">
+      <h2 id="year-2024">2024</h2>
+      <ul class="entry-list">
+        <li data-venue="ACL">
+          <h3>Text-like Encoding of Collaborative Information in Large Language Models for Recommendation</h3>
+          <p class="authors">Yang Zhang, Keqin Bao, Ming Yan, Wenjie Wang, Fuli Feng &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">ACL 2024 · Corresponding author</p>
+          <p class="entry-links"><a href="https://arxiv.org/pdf/2406.03210">PDF</a> <a href="https://github.com/zyang1580/BinLLM">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>LLMs &amp; Agents</span></p>
+        </li>
+        <li data-venue="NeurIPS">
+          <h3>β-DPO: Direct Preference Optimization with Dynamic β</h3>
+          <p class="authors">Junkang Wu, Yuexiang Xie, Zhengyi Yang, Jiancan Wu, Jinyang Gao, Bolin Ding, Xiang Wang &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">NeurIPS 2024 (Accept Rate: 25.8%) · Corresponding author</p>
+          <p class="entry-links"><a href="https://arxiv.org/pdf/2407.08639">PDF</a> <a href="https://github.com/junkangwu/beta-DPO">Code</a></p>
+          <p class="entry-topics"><span>LLMs &amp; Agents</span></p>
+        </li>
+        <li data-venue="NeurIPS">
+          <h3>Customizing Language Models with Instance-wise LoRA for Sequential Recommendation</h3>
+          <p class="authors">Xiaoyu Kong, Jiancan Wu, An Zhang, Leheng Sheng, Hui Lin, Xiang Wang &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">NeurIPS 2024 (Accept Rate: 25.8%) · Corresponding author</p>
+          <p class="entry-links"><a href="https://arxiv.org/pdf/2408.10159">PDF</a> <a href="https://github.com/AkaliKong/iLoRA">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>LLMs &amp; Agents</span></p>
+        </li>
+        <li data-venue="SIGIR">
+          <h3>Large Language Models are Learnable Planners for Long-Term Recommendation</h3>
+          <p class="authors">Wentao Shi, <strong>Xiangnan He</strong>*, Yang Zhang, Chongming Gao, Xinyue Li, Jizhi Zhang, Qifan Wang &amp; Fuli Feng</p>
+          <p class="entry-meta">SIGIR 2024 (Accept Rate: 20.1%) · Corresponding author</p>
+          <p class="entry-links"><a href="https://arxiv.org/pdf/2403.00843">PDF</a> <a href="https://github.com/jizhi-zhang/BiLLP">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>LLMs &amp; Agents</span></p>
+        </li>
+        <li data-venue="SIGIR">
+          <h3>Large Language-Recommendation Assistant</h3>
+          <p class="authors">Jiayi Liao, Sihang Li, Zhengyi Yang, Jiancan Wu, Yancheng Yuan, Xiang Wang &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">SIGIR 2024 (Accept Rate: 20.1%) · Corresponding author</p>
+          <p class="entry-links"><a href="https://arxiv.org/pdf/2312.02445">PDF</a> <a href="https://github.com/ljy0ustc/LLaRA">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>LLMs &amp; Agents</span></p>
+        </li>
+        <li data-venue="SIGIR">
+          <h3>Leave No Patient Behind: Enhancing Medication Recommendation for Rare Disease Patients</h3>
+          <p class="authors">Zihao Zhao, Yi Jing, Fuli Feng, Jiancan Wu, Chongming Gao &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">SIGIR 2024 (Accept Rate: 20.1%) · Corresponding author</p>
+          <p class="entry-links"><a href="https://arxiv.org/pdf/2403.17745">PDF</a> <a href="https://github.com/zzhUSTC2016/RAREMed">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span></p>
+        </li>
+        <li data-venue="SIGIR">
+          <h3>Fair Recommendations with Limited Sensitive Attributes: A Distributionally Robust Optimization Approach</h3>
+          <p class="authors">Tianhao Shi, Yang Zhang, Jizhi Zhang, Fuli Feng &amp; <strong>Xiangnan He</strong></p>
+          <p class="entry-meta">SIGIR 2024 (Accept Rate: 20.1%)</p>
+          <p class="entry-links"><a href="https://arxiv.org/pdf/2405.01063">PDF</a> <a href="https://github.com/TianhaoShi2001/DRFO">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="SIGIR">
+          <h3>Diffusion Models for Generative Outfit Recommendation</h3>
+          <p class="authors">Yiyan Xu, Wenjie Wang, Fuli Feng, Yunshan Ma, Jizhi Zhang &amp; <strong>Xiangnan He</strong></p>
+          <p class="entry-meta">SIGIR 2024 (Accept Rate: 20.1%)</p>
+          <p class="entry-links"><a href="https://arxiv.org/pdf/2402.17279">PDF</a> <a href="https://github.com/YiyanXu/DiFashion">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Vision &amp; Multimodal AI</span></p>
+        </li>
+        <li data-venue="WWW">
+          <h3>Item-side Fairness of Large Language Model-based Recommendation System</h3>
+          <p class="authors">Meng Jiang, Keqin Bao, Jizhi Zhang, Wenjie Wang, Zhengyi Yang, Fuli Feng &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">WWW 2024 (Accept Rate: 20.2%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/www24-LLMFairness.pdf">PDF</a> <a href="https://github.com/JiangM-C/IFairLRS.git">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>LLMs &amp; Agents</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="WWW">
+          <h3>Lower-Left Partial AUC: An Effective and Efficient Optimization Metric for Recommendation</h3>
+          <p class="authors">Wentao Shi, Chenxu Wang, Fuli Feng, Yang Zhang, Wenjie Wang, Junkang Wu &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">WWW 2024 (Accept Rate: 20.2%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/www24-LLPAUC.pdf">PDF</a> <a href="https://github.com/swt-user/LLPAUC">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span></p>
+        </li>
+        <li data-venue="WWW">
+          <h3>EXGC: Bridging Efficiency and Explainability in Graph Condensation</h3>
+          <p class="authors">Junfeng Fang, Xinglin Li, Yongduo Sui, Yuan Gao, Guibin Zhang, Kun Wang, Xiang Wang &amp; <strong>Xiangnan He</strong></p>
+          <p class="entry-meta">WWW 2024 (Accept Rate: 20.2%)</p>
+          <p class="entry-links"><a href="papers/www24-EXGC.pdf">PDF</a> <a href="https://github.com/MangoKiller/EXGC">Code</a></p>
+          <p class="entry-topics"><span>Graph Learning</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="WWW">
+          <h3>Proactive Recommendation with Iterative Preference Guidance</h3>
+          <p class="authors">Shuxian Bi, Wenjie Wang, Hang Pan, Fuli Feng &amp; <strong>Xiangnan He</strong></p>
+          <p class="entry-meta">WWW 2024 (Short)</p>
+          <p class="entry-links"><a href="papers/www24-proactive-rec.pdf">PDF</a> <a href="https://github.com/GabyUSTC/IPG-Rec">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span></p>
+        </li>
+        <li data-venue="ICLR">
+          <h3>Towards 3D Molecule-Text Interpretation in Language Models</h3>
+          <p class="authors">Sihang Li, Zhiyuan Liu, Yanchen Luo, Xiang Wang, <strong>Xiangnan He</strong>*, Kenji Kawaguchi, Tat-Seng Chua &amp; Qi Tian</p>
+          <p class="entry-meta">ICLR 2024 (Accept Rate: 31%) · Corresponding author</p>
+          <p class="entry-links"><a href="https://arxiv.org/pdf/2401.13923.pdf">PDF</a> <a href="https://github.com/lsh0520/3D-MoLM">Code</a></p>
+          <p class="entry-topics"><span>LLMs &amp; Agents</span> <span>Vision &amp; Multimodal AI</span></p>
+        </li>
+        <li data-venue="ICLR">
+          <h3>Be Aware of the Neighborhood Effect: Modeling Selection Bias under Interference for Recommendation</h3>
+          <p class="authors">Haoxuan Li, Chunyuan Zheng, Sihao Ding, Fuli Feng, <strong>Xiangnan He</strong>, Zhi Geng &amp; Peng Wu</p>
+          <p class="entry-meta">ICLR 2024 (Accept Rate: 31%)</p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Causality &amp; Debiasing</span></p>
+        </li>
+        <li data-venue="AAAI">
+          <h3>Boosting Few-shot Learning via Attentive Feature Regularization</h3>
+          <p class="authors">Xingyu Zhu, Shuo Wang, Jinda Lu, Yanbin Hao, Haifeng Liu &amp; <strong>Xiangnan He</strong></p>
+          <p class="entry-meta">AAAI 2024 (Accept Rate: 23.75%)</p>
+          <p class="entry-links"><a href="papers/aaai24-AFR.pdf">PDF</a></p>
+          <p class="entry-topics"><span>Machine Learning</span></p>
+        </li>
+        <li data-venue="AAAI">
+          <h3>Text-to-Image Generation for Abstract Concepts</h3>
+          <p class="authors">Jiayi Liao, Xu Chen, Qiang Fu, Lun Du, <strong>Xiangnan He</strong>, Xiang Wang, Shi Han &amp; Dongmei Zhang</p>
+          <p class="entry-meta">AAAI 2024 (Accept Rate: 23.75%)</p>
+          <p class="entry-links"><a href="papers/aaai24-TIAC.pdf">PDF</a></p>
+          <p class="entry-topics"><span>Vision &amp; Multimodal AI</span></p>
+        </li>
+        <li data-venue="TOIS">
+          <h3>CIRS: Bursting Filter Bubbles by Counterfactual Interactive Recommender System</h3>
+          <p class="authors">Chongming Gao, Wenqiang Lei, Jiawei Chen, Siqi Wang, <strong>Xiangnan He</strong>*, Shijun Li, Biao Li, Yuan Zhang &amp; Peng Jiang</p>
+          <p class="entry-meta">ACM Transactions on Information Systems (TOIS) · Corresponding author</p>
+          <p class="entry-links"><a href="https://arxiv.org/pdf/2204.01266.pdf">PDF</a> <a href="https://github.com/chongminggao/CIRS-codes">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Causality &amp; Debiasing</span> <span>Trustworthy AI</span></p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="publication-year" data-year="2023" aria-labelledby="year-2023">
+      <h2 id="year-2023">2023</h2>
+      <ul class="entry-list">
+        <li data-venue="NeurIPS">
+          <h3>Fairly Recommending with Social Attributes: A Flexible and Controllable Optimization Approach</h3>
+          <p class="authors">Jinqiu Jin, Haoxuan Li, Fuli Feng, Sihao Ding, Peng Wu &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">NeurIPS 2023 (Accept Rate: 26.1%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/neurips23-Social-IGF.pdf">PDF</a> <a href="https://github.com/mitao-cat/nips23_social_igf">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="NeurIPS">
+          <h3>Understanding Contrastive Learning via Distributionally Robust Optimization</h3>
+          <p class="authors">Junkang Wu, Jiawei Chen, Jiancan Wu, Wentao Shi, Xiang Wang &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">NeurIPS 2023 (Accept Rate: 26.1%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/neurips23-ADNCE.pdf">PDF</a> <a href="https://github.com/junkangwu/ADNCE">Code</a></p>
+          <p class="entry-topics"><span>Machine Learning</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="NeurIPS">
+          <h3>Evaluating Post-hoc Explanations for Graph Neural Networks via Robustness Analysis</h3>
+          <p class="authors">Junfeng Fang, Wei Liu, Xiang Wang, Zemin Liu, An Zhang, Yuan Gao &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">NeurIPS 2023 (Accept Rate: 26.1%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/neurips23-SimOAR.pdf">PDF</a> <a href="https://github.com/MangoKiller/SimOAR_OAR">Code</a></p>
+          <p class="entry-topics"><span>Graph Learning</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="NeurIPS">
+          <h3>Unleashing the Power of Graph Data Augmentation on Covariate Shift</h3>
+          <p class="authors">Yongduo Sui, Qitian Wu, Jiancan Wu, Qing Cui, Longfei Li, JUN ZHOU, Xiang Wang &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">NeurIPS 2023 (Accept Rate: 26.1%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/neurips23-AIA.pdf">PDF</a> <a href="https://github.com/yongduosui/AIA">Code</a></p>
+          <p class="entry-topics"><span>Graph Learning</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="NeurIPS">
+          <h3>Generate What You Prefer: Reshaping Sequential Recommendation via Guided Diffusion</h3>
+          <p class="authors">Zhengyi Yang, Jiancan Wu, Zhicai Wang, Xiang Wang, Yancheng Yuan &amp; <strong>Xiangnan He</strong></p>
+          <p class="entry-meta">NeurIPS 2023 (Accept Rate: 26.1%)</p>
+          <p class="entry-links"><a href="papers/neurips23-DreamRec.pdf">PDF</a> <a href="https://github.com/YangZhengyi98/DreamRec">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span></p>
+        </li>
+        <li data-venue="NeurIPS">
+          <h3>Removing Hidden Confounding in Recommendation: A Unified Multi-Task Learning Approach</h3>
+          <p class="authors">Haoxuan Li, Kunhan Wu, Chunyuan Zheng, Yanghao Xiao, Hao Wang, Fuli Feng, <strong>Xiangnan He</strong>, Zhi Geng &amp; Peng Wu</p>
+          <p class="entry-meta">NeurIPS 2023 (Accept Rate: 26.1%)</p>
+          <p class="entry-links"><a href="papers/neurips23-hidden-confounder.pdf">PDF</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Causality &amp; Debiasing</span></p>
+        </li>
+        <li data-venue="RecSys">
+          <h3>TALLRec: An Effective and Efficient Tuning Framework to Align Large Language Model with Recommendation</h3>
+          <p class="authors">Keqin Bao, Jizhi Zhang, Yang Zhang, Wenjie Wang, Fuli Feng &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">Recsys 2023 (Accept Rate: 25.3%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/recsys23-TALLRec.pdf">PDF</a> <a href="https://github.com/SAI990323/TALLRec">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>LLMs &amp; Agents</span></p>
+        </li>
+        <li data-venue="RecSys">
+          <h3>Is ChatGPT Fair for Recommendation? Evaluating Fairness in Large Language Model Recommendation</h3>
+          <p class="authors">Jizhi Zhang, Keqin Bao, Yang Zhang, Wenjie Wang, Fuli Feng &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">Recsys 2023 (Accept Rate: 25.3%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/recsys23-FaiRLLM.pdf">PDF</a> <a href="https://github.com/jizhi-zhang/FaiRLLM">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>LLMs &amp; Agents</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="RecSys">
+          <h3>RecAD: Towards A Unified Library for Recommender Attack and Defense</h3>
+          <p class="authors">Changsheng Wang, Jianbai Ye, Wenjie Wang, Chongming Gao, Fuli Feng &amp; <strong>Xiangnan He</strong></p>
+          <p class="entry-meta">Recsys 2023 (Reproducibility)</p>
+          <p class="entry-links"><a href="papers/recsys23-RecAD.pdf">PDF</a> <a href="https://github.com/gusye1234/recad">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="ACM MM">
+          <h3>Semantic-based Selection, Synthesis, and Supervision for Few-shot Learning</h3>
+          <p class="authors">Jinda Lu, Shuo Wang, XinYu Zhang, Yanbin Hao &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">ACM MM 2023 (Full, Accept Rate: 29.3%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/mm23-4S-few-shot.pdf">PDF</a> <a href="https://github.com/injadlu/4S-MM23-">Code</a></p>
+          <p class="entry-topics"><span>Machine Learning</span></p>
+        </li>
+        <li data-venue="ACM MM">
+          <h3>CgT-GAN: CLIP-guided Text GAN for Image Captioning</h3>
+          <p class="authors">Jiarui Yu, Haoran Li, Yanbin Hao, Bin Zhu, Tong Xu &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">ACM MM 2023 (Full, Accept Rate: 29.3%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/mm23-CgT-GAN.pdf">PDF</a> <a href="https://github.com/Lihr747/CgtGAN">Code</a></p>
+          <p class="entry-topics"><span>Vision &amp; Multimodal AI</span></p>
+        </li>
+        <li data-venue="ACL">
+          <h3>Counterfactual Active Learning for Out-of-Distribution Generalization</h3>
+          <p class="authors">Xun Deng, Wenjie Wang, Fuli Feng, Hanwang Zhang, <strong>Xiangnan He</strong> &amp; Yong Liao</p>
+          <p class="entry-meta">ACL 2023 (Full)</p>
+          <p class="entry-links"><a href="papers/acl23-CounterAL.pdf">PDF</a> <a href="https://github.com/xiangtanshi/CounterAL">Code</a></p>
+          <p class="entry-topics"><span>Causality &amp; Debiasing</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="IJCAI">
+          <h3>Discriminative-Invariant Representation Learning for Unbiased Recommendation</h3>
+          <p class="authors">Hang Pan, Jiawei Chen, Fuli Feng, Wentao Shi, Junkang Wu &amp; <strong>Xiangnan He</strong></p>
+          <p class="entry-meta">IJCAI 2023 (Full, Accept Rate: 15%)</p>
+          <p class="entry-links"><a href="papers/ijcai23-DIRL.pdf">PDF</a> <a href="https://github.com/HungPaan/DIRL">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Causality &amp; Debiasing</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="SIGIR">
+          <h3>A Generic Learning Framework for Sequential Recommendation with Distribution Shifts</h3>
+          <p class="authors">Zhengyi Yang, <strong>Xiangnan He</strong>*, Jizhi Zhang, Jiancan Wu, Xin Xin, Jiawei Chen &amp; Xiang Wang</p>
+          <p class="entry-meta">SIGIR 2023 (Full, Accept Rate: 20.1%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/sigir23-DROS.pdf">PDF</a> <a href="https://github.com/YangZhengyi98/DROS">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="SIGIR">
+          <h3>Alleviating Matthew Effect of Offline Reinforcement Learning in Recommendation</h3>
+          <p class="authors">Chongming Gao, Kexin Huang, Jiawei Chen, Yuan Zhang, Biao Li, Peng Jiang, Shiqi Wang, Zhong Zhang &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">SIGIR 2023 (Full, Accept Rate: 20.1%) · Corresponding author · <span class="distinction">Best Paper Honorable Mention</span></p>
+          <p class="entry-links"><a href="papers/sigir23-DORL.pdf">PDF</a> <a href="https://github.com/chongminggao/dorl-codes">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Causality &amp; Debiasing</span></p>
+        </li>
+        <li data-venue="SIGIR">
+          <h3>Reformulating CTR Prediction: Learning Invariant Feature Interactions for Recommendation</h3>
+          <p class="authors">Yang Zhang, Tianhao Shi, Fuli Feng, Wenjie Wang, Dingxian Wang, <strong>Xiangnan He</strong>* &amp; Yongdong Zhang</p>
+          <p class="entry-meta">SIGIR 2023 (Full, Accept Rate: 20.1%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/sigir23-DIL.pdf">PDF</a> <a href="https://github.com/zyang1580/dil">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span></p>
+        </li>
+        <li data-venue="SIGIR">
+          <h3>Diffusion Recommender Model</h3>
+          <p class="authors">Wenjie Wang, Yiyan Xu, Fuli Feng, Xinyu Lin, <strong>Xiangnan He</strong> &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">SIGIR 2023 (Full, Accept Rate: 20.1%)</p>
+          <p class="entry-links"><a href="papers/sigir23-DiffRec.pdf">PDF</a> <a href="https://github.com/YiyanXu/DiffRec">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span></p>
+        </li>
+        <li data-venue="CVPR">
+          <h3>Bi-directional Distribution Alignment for Transductive Zero Shot Learning</h3>
+          <p class="authors">Zhicai Wang, Yanbin Hao, Tingting Mu, Ouxiang Li, Shuo Wang &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">CVPR 2023 (Full) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/cvpr23-TZSL.pdf">PDF</a> <a href="https://github.com/Zhicaiwww/Bi-VAEGAN">Code</a></p>
+          <p class="entry-topics"><span>Machine Learning</span></p>
+        </li>
+        <li data-venue="WWW">
+          <h3>Addressing Heterophily in Graph Anomaly Detection: A Perspective of Graph Spectrum</h3>
+          <p class="authors">Yuan Gao, Xiang Wang, <strong>Xiangnan He</strong>*, Zhenguang Liu, Huamin Feng &amp; Yongdong Zhang</p>
+          <p class="entry-meta">WWW 2023 (Full, Accept Rate: 19.2%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/www23-graphAD.pdf">PDF</a> <a href="https://github.com/blacksingular/GHRN">Code</a></p>
+          <p class="entry-topics"><span>Graph Learning</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="WWW">
+          <h3>On the Theories Behind Hard Negative Sampling for Recommendation</h3>
+          <p class="authors">Wentao Shi, Jiawei Chen, Fuli Feng, Jizhi Zhang, Junkang Wu, Chongming Gao &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">WWW 2023 (Full, Accept Rate: 19.2%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/www23-ns-rec.pdf">PDF</a> <a href="https://github.com/swt-user/WWW_2023_code">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span></p>
+        </li>
+        <li data-venue="WWW">
+          <h3>GIF: A General Graph Unlearning Strategy via Influence Function</h3>
+          <p class="authors">Jiancan Wu, Yi Yang, Yuchun Qian, Yongduo Sui, Xiang Wang &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">WWW 2023 (Full, Accept Rate: 19.2%) · Corresponding author</p>
+          <p class="entry-links"><a href="https://arxiv.org/pdf/2304.02835.pdf">PDF</a> <a href="https://github.com/junkangwu/Adap_tau">Code</a></p>
+          <p class="entry-topics"><span>Graph Learning</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="WWW">
+          <h3>Adap-τ: Adaptively Modulating Embedding Magnitude for Recommendation</h3>
+          <p class="authors">Jiawei Chen, Junkang Wu, Jiancan Wu, Xuezhi Cao, Sheng Zhou &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">WWW 2023 (Full, Accept Rate: 19.2%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/www23-adap.pdf">PDF</a> <a href="https://github.com/junkangwu/Adap_tau">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span></p>
+        </li>
+        <li data-venue="AAAI">
+          <h3>Knowledge Graph Embedding by Normalizing Flows</h3>
+          <p class="authors">Changyi Xiao, <strong>Xiangnan He</strong>* &amp; Yixin Cao</p>
+          <p class="entry-meta">AAAI 2023 (Full) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/aaai23-NFE.pdf">PDF</a> <a href="https://github.com/changyi7231/NFE">Code</a></p>
+          <p class="entry-topics"><span>Graph Learning</span></p>
+        </li>
+        <li data-venue="WSDM">
+          <h3>Unbiased Knowledge Distillation for Recommendation</h3>
+          <p class="authors">Gang Chen, Jiawei Chen, Fuli Feng, Sheng Zhou &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">WSDM 2023 (Full, Accept Rate: 17.8%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/wsdm23-UnbiasedKD.pdf">PDF</a> <a href="https://github.com/chengang95/UnKD">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Causality &amp; Debiasing</span></p>
+        </li>
+        <li data-venue="WSDM">
+          <h3>Alleviating Structural Distribution Shift in Graph Anomaly Detection</h3>
+          <p class="authors">Yuan Gao, Xiang Wang, <strong>Xiangnan He</strong>*, Zhenguang Liu, Huamin Feng &amp; Yongdong Zhang</p>
+          <p class="entry-meta">WSDM 2023 (Full, Accept Rate: 17.8%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/wsdm23-GDN.pdf">PDF</a> <a href="https://github.com/blacksingular/wsdm_GDN">Code</a></p>
+          <p class="entry-topics"><span>Graph Learning</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="WSDM">
+          <h3>Cooperative Explanations of Graph Neural Networks</h3>
+          <p class="authors">Junfeng Fang, Xiang Wang, An Zhang, Zemin Liu, <strong>Xiangnan He</strong> &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">WSDM 2023 (Full, Accept Rate: 17.8%)</p>
+          <p class="entry-links"><a href="papers/wsdm23-CGE.pdf">PDF</a> <a href="https://anonymous.4open.science/r/CGE_demo-2AD0/README.md">Code</a></p>
+          <p class="entry-topics"><span>Graph Learning</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="TBD">
+          <h3>Rethinking Missing Data: Aleatoric Uncertainty-Aware Recommendation</h3>
+          <p class="authors">Chenxu Wang, Fuli Feng, Yang Zhang, Qifan Wang, Xunhan Hu &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">IEEE Transactions on Big Data (TBD 2023) · Corresponding author</p>
+          <p class="entry-links"><a href="https://arxiv.org/pdf/2209.11679.pdf">PDF</a> <a href="https://github.com/wang975679801/AUR">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="TNNLS">
+          <h3>Learning to Double-check Model Prediction from a Causal Perspective</h3>
+          <p class="authors">Xun Deng, Fuli Feng, Xiang Wang, <strong>Xiangnan He</strong>, Hanwang Zhang &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">IEEE Transactions on Neural Networks and Learning Systems (TNNLS 2023)</p>
+          <p class="entry-links"><a href="papers/TNNLS23-L2D.pdf">PDF</a> <a href="https://github.com/xiangtanshi/L2D">Code</a></p>
+          <p class="entry-topics"><span>Causality &amp; Debiasing</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="TKDE">
+          <h3>Popularity Bias Is Not Always Evil: Disentangling Benign and Harmful Bias for Recommendation</h3>
+          <p class="authors">Zihao Zhao, Jiawei Chen, Sheng Zhou, <strong>Xiangnan He</strong>*, Xuezhi Cao, Fuzheng Zhang &amp; Wei Wu</p>
+          <p class="entry-meta">IEEE Transactions on Knowledge and Data Engineering (TKDE 2023) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/tkde23-TIDE.pdf">PDF</a> <a href="https://github.com/zzhUSTC2016/TIDE">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Causality &amp; Debiasing</span></p>
+        </li>
+        <li data-venue="TOIS">
+          <h3>Causal Inference in Recommender Systems: A Survey and Future Directions</h3>
+          <p class="authors">Chen Gao, Yu Zheng, Wenjie Wang, Fuli Feng, <strong>Xiangnan He</strong> &amp; Yong Li</p>
+          <p class="entry-meta">ACM Transactions on Information Systems (TOIS 2023)</p>
+          <p class="entry-links"><a href="https://arxiv.org/pdf/2208.12397.pdf">PDF</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Causality &amp; Debiasing</span></p>
+        </li>
+        <li data-venue="JCST">
+          <h3>Inductive Lottery Ticket Learning for Graph Neural Networks</h3>
+          <p class="authors">Yongduo Sui, Xiang Wang, Tianlong Chen, Meng Wang, &amp; <strong>Xiangnan He</strong>* &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">Journal of Computer Science and Technology (JCST) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/JCST-gnn-lottery.pdf">PDF</a> <a href="https://github.com/yongduosui/ICPG">Code</a></p>
+          <p class="entry-topics"><span>Graph Learning</span></p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="publication-year" data-year="2022" aria-labelledby="year-2022">
+      <h2 id="year-2022">2022</h2>
+      <ul class="entry-list">
+        <li data-venue="TOIS">
+          <h3>Addressing Confounding Feature Issue for Causal Recommendation</h3>
+          <p class="authors"><strong>Xiangnan He</strong>, Yang Zhang, Fuli Feng, Chonggang Song, Lingling Yi, Guohui Ling &amp; Yongdong Zhang</p>
+          <p class="entry-meta">ACM Transactions on Information Systems (TOIS 2022)</p>
+          <p class="entry-links"><a href="https://arxiv.org/pdf/2205.06532.pdf">PDF</a> <a href="https://github.com/zyang1580/DCR">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Causality &amp; Debiasing</span></p>
+        </li>
+        <li data-venue="CIKM">
+          <h3>KuaiRec: A Fully-observed Dataset and Insights for Evaluating Recommender Systems</h3>
+          <p class="authors">Chongming Gao, Shijun Li, Wenqiang Lei, Jiawei Chen, Biao Li, Peng Jiang, <strong>Xiangnan He</strong>, Jiaxin Mao &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">CIKM 2022 (Full Research)</p>
+          <p class="entry-links"><a href="papers/cikm22-kuairec.pdf">PDF</a> <a href="https://kuairec.com/">Dataset</a> <a href="https://github.com/xiwenchao/fully_observed_demo">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span></p>
+        </li>
+        <li data-venue="CIKM">
+          <h3>KuaiRand: An Unbiased Sequential Recommendation Dataset with Randomly Exposed Videos</h3>
+          <p class="authors">Chongming Gao, Shijun Li, Yuan Zhang, Jiawei Chen, Biao Li, Wenqiang Lei, Peng Jiang &amp; <strong>Xiangnan He</strong></p>
+          <p class="entry-meta">CIKM 2022 (Resource Track)</p>
+          <p class="entry-links"><a href="papers/cikm22-kuairand.pdf">PDF</a> <a href="https://kuairand.com/">Dataset</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Causality &amp; Debiasing</span></p>
+        </li>
+        <li data-venue="ACM MM">
+          <h3>Multi-directional Knowledge Transfer for Few-Shot Learning</h3>
+          <p class="authors">Shuo Wang, Xinyu Zhang, Yanbin Hao, Chengbing Wang &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">ACM MM 2022 (Full, Accept Rate: 27.9%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/mm22-knowledge-few-shot.pdf">PDF</a> <a href="https://github.com/zxyGenesis/MDKT">Code</a></p>
+          <p class="entry-topics"><span>Machine Learning</span></p>
+        </li>
+        <li data-venue="ACM MM">
+          <h3>Hierarchical Hourglass Convolutional Network for Efficient Video Classification</h3>
+          <p class="authors">Yi Tan, Yanbin Hao*, Hao Zhang, Shou Wang &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">ACM MM 2022 (Full, Accept Rate: 27.9%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/mm22-hourglass-cnn-video.pdf">PDF</a> <a href="https://github.com/ty-97/H2CN">Code</a></p>
+          <p class="entry-topics"><span>Vision &amp; Multimodal AI</span></p>
+        </li>
+        <li data-venue="ACM MM">
+          <h3>Parameterization of Cross-Token Relations with Relative Positional Encoding for Vision MLP</h3>
+          <p class="authors">Zhicai Wang, Yanbin Hao, Xingyu Gao, Hao Zhang, Shuo Wang, Tingting Mu &amp; <strong>Xiangnan He</strong></p>
+          <p class="entry-meta">ACM MM 2022 (Full, Accept Rate: 27.9%)</p>
+          <p class="entry-links"><a href="papers/mm22-PosMLP.pdf">PDF</a> <a href="https://github.com/Zhicaiwww/PosMLP">Code</a></p>
+          <p class="entry-topics"><span>Vision &amp; Multimodal AI</span></p>
+        </li>
+        <li data-venue="ACM MM">
+          <h3>Unsupervised Video Hashing with Multi-granularity Contextualization and Multi-structure Preservation</h3>
+          <p class="authors">Yanbin Hao, Jingru Duan, Hao Zhang, Bin Zhu, Pengyuan Zhou &amp; <strong>Xiangnan He</strong></p>
+          <p class="entry-meta">ACM MM 2022 (Full, Accept Rate: 27.9%)</p>
+          <p class="entry-links"><a href="papers/mm22-video-hashing.pdf">PDF</a> <a href="https://github.com/haoyanbin918/MCMSH">Code</a></p>
+          <p class="entry-topics"><span>Vision &amp; Multimodal AI</span> <span>Search &amp; Retrieval</span></p>
+        </li>
+        <li data-venue="ACM MM">
+          <h3>Invariant Representation Learning for Multimedia Recommendation</h3>
+          <p class="authors">Xiaoyu Du, Zike Wu, Fuli Feng, <strong>Xiangnan He</strong> &amp; Jinhui Tang</p>
+          <p class="entry-meta">ACM MM 2022 (Full, Accept Rate: 27.9%)</p>
+          <p class="entry-links"><a href="papers/mm22-irl-rec.pdf">PDF</a> <a href="https://github.com/nickwzk/InvRL">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Vision &amp; Multimodal AI</span></p>
+        </li>
+        <li data-venue="KDD">
+          <h3>Causal Attention for Interpretable and Generalizable Graph Classification</h3>
+          <p class="authors">Yongduo Sui, Xiang Wang, Jiancan Wu, Min Lin, <strong>Xiangnan He</strong> &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">KDD 2022 (Full Research, Accept Rate: 15%)</p>
+          <p class="entry-links"><a href="papers/kdd22-causal-gnn.pdf">PDF</a> <a href="https://github.com/yongduosui/CAL">Code</a></p>
+          <p class="entry-topics"><span>Graph Learning</span> <span>Causality &amp; Debiasing</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="KDD">
+          <h3>Addressing Unmeasured Confounder for Recommendation with Sensitivity Analysis</h3>
+          <p class="authors">Sihao Ding, Peng Wu, Fuli Feng, Yitong Wang, <strong>Xiangnan He</strong>, Yong Liao &amp; Yongdong Zhang</p>
+          <p class="entry-meta">KDD 2022 (Full Research, Accept Rate: 15%)</p>
+          <p class="entry-links"><a href="papers/kdd22-deconfound-rec.pdf">PDF</a> <a href="https://github.com/Dingseewhole/Robust_Deconfounder_master/">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Causality &amp; Debiasing</span></p>
+        </li>
+        <li data-venue="ICML">
+          <h3>Let Invariant Rationale Discovery Inspire Graph Contrastive Learning</h3>
+          <p class="authors">Sihang Li, Xiang Wang*, An Zhang, Ying-Xin Wu, <strong>Xiangnan He</strong>* &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">ICML 2022 (Full, Accept Rate: 21.9%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/icml22-invariant-graph.pdf">PDF</a> <a href="https://github.com/lsh0520/RGCL">Code</a></p>
+          <p class="entry-topics"><span>Graph Learning</span></p>
+        </li>
+        <li data-venue="TPAMI">
+          <h3>Reinforced Causal Explainer for Graph Neural Networks</h3>
+          <p class="authors">Xiang Wang, Yingxin Wu, An Zhang, Fuli Feng, <strong>Xiangnan He</strong> &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)</p>
+          <p class="entry-links"><a href="https://arxiv.org/abs/2204.11028">PDF</a> <a href="https://github.com/xiangwang1223/reinforced_causal_explainer">Code</a></p>
+          <p class="entry-topics"><span>Graph Learning</span> <span>Causality &amp; Debiasing</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="SIGIR">
+          <h3>Interpolative Distillation for Unifying Biased and Debiased Recommendation</h3>
+          <p class="authors">Sihao Ding, Fuli Feng, <strong>Xiangnan He</strong>, Jinqiu Jin, Wenjie Wang, Yong Liao &amp; Yongdong Zhang</p>
+          <p class="entry-meta">SIGIR 2022 (Full, Accept rate: 20%)</p>
+          <p class="entry-links"><a href="papers/sigir22-InterD.pdf">PDF</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Causality &amp; Debiasing</span></p>
+        </li>
+        <li data-venue="CVPR">
+          <h3>Group Contextualization for Video Recognition</h3>
+          <p class="authors">Yanbin Hao, Hao Zhang, Chong-Wah Ngo &amp; <strong>Xiangnan He</strong></p>
+          <p class="entry-meta">CVPR 2022 (Full, Accept rate: 25.3%)</p>
+          <p class="entry-links"><a href="papers/cvpr22-group-video.pdf">PDF</a> <a href="https://github.com/haoyanbin918/Group-Contextualization">Code</a></p>
+          <p class="entry-topics"><span>Vision &amp; Multimodal AI</span></p>
+        </li>
+        <li data-venue="ICLR">
+          <h3>Discovering Invariant Rationales for Graph Neural Networks</h3>
+          <p class="authors">Ying-Xin Wu, Xiang Wang, An Zhang, <strong>Xiangnan He</strong> &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">ICLR 2022</p>
+          <p class="entry-links"><a href="papers/iclr22-invariant-gnn.pdf">PDF</a> <a href="https://github.com/Wuyxin/DIR-GNN">Code</a></p>
+          <p class="entry-topics"><span>Graph Learning</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="ACL">
+          <h3>Learning to Imagine: Integrating Counterfactual Thinking in Neural Discrete Reasoning</h3>
+          <p class="authors">Moxin Li, Fuli Feng, Hanwang Zhang, <strong>Xiangnan He</strong>, Fengbin Zhu &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">ACL 2022 (Full, main conference)</p>
+          <p class="entry-links"><a href="papers/ACL22-learning2imagine.pdf">PDF</a> <a href="https://github.com/NExTplusplus/TAT-QA">Code</a></p>
+          <p class="entry-topics"><span>Machine Learning</span> <span>Causality &amp; Debiasing</span></p>
+        </li>
+        <li data-venue="WWW">
+          <h3>Cross Pairwise Ranking for Unbiased Item Recommendation</h3>
+          <p class="authors">Qi Wan, <strong>Xiangnan He</strong>*, Xiang Wang, Jiancan Wu, Wei Guo &amp; Ruiming Tang</p>
+          <p class="entry-meta">WWW 2022 (Full, Accept rate: 17.7%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/www22-cpr.pdf">PDF</a> <a href="https://github.com/Qcactus/CPR">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Causality &amp; Debiasing</span></p>
+        </li>
+        <li data-venue="WWW">
+          <h3>Causal Representation Learning for Out-of-Distribution Recommendation</h3>
+          <p class="authors">Wenjie Wang, Xinyu Lin, Fuli Feng, <strong>Xiangnan He</strong>, Min Lin &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">WWW 2022 (Full, Accept rate: 17.7%)</p>
+          <p class="entry-links"><a href="papers/www22-ood-rec.pdf">PDF</a> <a href="https://github.com/Linxyhaha/COR">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Causality &amp; Debiasing</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="WWW">
+          <h3>Learning Robust Recommenders through Cross-Model Agreement</h3>
+          <p class="authors">Yu Wang, Xin Xin, Zaiqiao Meng, Jeoman Jose, Fuli Feng &amp; <strong>Xiangnan He</strong></p>
+          <p class="entry-meta">WWW 2022 (Full, Accept rate: 17.7%)</p>
+          <p class="entry-links"><a href="papers/www22-robust-rec.pdf">PDF</a> <a href="https://github.com/wangyu-ustc/DeCA">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="WWW">
+          <h3>Interactive Hypergraph Neural Network for Personalized Product Search</h3>
+          <p class="authors">Dian Cheng, Jiawei Chen, Wenjun Peng, Wenqin Ye, Fuyu Lv, Tao Zhuang, Xiaoyi Zeng &amp; <strong>Xiangnan He</strong></p>
+          <p class="entry-meta">WWW 2022 (Full, Accept rate: 17.7%)</p>
+          <p class="entry-links"><a href="papers/www22-personalized-search.pdf">PDF</a> <a href="https://github.com/CDboyOne/IHGNN">Code</a></p>
+          <p class="entry-topics"><span>Search &amp; Retrieval</span> <span>Graph Learning</span></p>
+        </li>
+        <li data-venue="TOIS">
+          <h3>Bias and Debias in Recommender System: A Survey and Future Directions</h3>
+          <p class="authors">Jiawei Chen, Hande Dong, Xiang Wang, Fuli Feng, Meng Wang &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">ACM Transactions on Information Systems (TOIS 2022) · Corresponding author</p>
+          <p class="entry-links"><a href="https://arxiv.org/pdf/2010.03240.pdf">PDF</a> <a href="slides/recsys21_tutorial_bias_slides.pdf">Slides</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Causality &amp; Debiasing</span></p>
+        </li>
+        <li data-venue="TORS">
+          <h3>Graph Neural Networks for Recommender Systems: Challenges, Methods, and Directions</h3>
+          <p class="authors">Chen Gao, Yu Zheng, Nian Li, Yinfeng Li, Yingrong Qin, Jinghua Piao, Yuhan Quan, Jianxin Chang, Depeng Jin, <strong>Xiangnan He</strong> &amp; Yong Li</p>
+          <p class="entry-meta">ACM Transactions on Recommender Systems (TORS 2022)</p>
+          <p class="entry-links"><a href="https://arxiv.org/pdf/2109.12843.pdf">PDF</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Graph Learning</span></p>
+        </li>
+        <li data-venue="TCSVT">
+          <h3>Attention in Attention: Modeling Context Correlation for Efficient Video Classification</h3>
+          <p class="authors">Yanbin Hao, Shuo Wang, Pei Cao, Xinjian Gao, Tong Xu, Jinmeng Wu &amp; <strong>Xiangnan He</strong></p>
+          <p class="entry-meta">IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)</p>
+          <p class="entry-links"><a href="https://arxiv.org/pdf/2204.09303.pdf">PDF</a> <a href="https://github.com/haoyanbin918/Attention-in-Attention">Code</a></p>
+          <p class="entry-topics"><span>Vision &amp; Multimodal AI</span></p>
+        </li>
+        <li data-venue="FOCS">
+          <h3>Rumor Detection with Self-supervised Learning on Texts and Social Graph</h3>
+          <p class="authors">Yuan Gao, Xiang Wang*, <strong>Xiangnan He</strong>*, Huamin Feng &amp; Yongdong Zhang</p>
+          <p class="entry-meta">Frontiers of Computer Science (FOCS) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/focs22-social-rumor.pdf">PDF</a></p>
+          <p class="entry-topics"><span>Graph Learning</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="TOIS">
+          <h3>Time-aware Path Reasoning on Knowledge Graph for Recommendation</h3>
+          <p class="authors">Yuyue Zhao, Xiang Wang, Jiawei Chen, Wei Tang, Yashen Wang, <strong>Xiangnan He</strong> &amp; Haiyong Xie</p>
+          <p class="entry-meta">ACM Transactions on Information Systems (TOIS 2022)</p>
+          <p class="entry-links"><a href="https://arxiv.org/pdf/2108.02634.pdf">PDF</a> <a href="https://github.com/Go0day/TPRec">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Graph Learning</span></p>
+        </li>
+        <li data-venue="TKDE">
+          <h3>A Survey on Neural Recommendation: From Collaborative Filtering to Content and Context Enriched Recommendation</h3>
+          <p class="authors">Le Wu, <strong>Xiangnan He</strong>, Xiang Wang, Kun Zhang &amp; Meng Wang</p>
+          <p class="entry-meta">IEEE Transactions on Knowledge and Data Engineering (TKDE 2022)</p>
+          <p class="entry-links"><a href="https://arxiv.org/pdf/2104.13030.pdf">PDF</a></p>
+          <p class="entry-topics"><span>Recommendation</span></p>
+        </li>
+        <li data-venue="TNNLS">
+          <h3>Causal Incremental Graph Convolution for Recommender System Retraining</h3>
+          <p class="authors">Sihao Ding, Fuli Feng, <strong>Xiangnan He</strong>, Yong Liao, Jun Shi &amp; Yongdong Zhang</p>
+          <p class="entry-meta">IEEE Transactions on Neural Networks and Learning Systems (TNNLS 2022)</p>
+          <p class="entry-links"><a href="https://arxiv.org/pdf/2108.06889.pdf">PDF</a> <a href="https://github.com/Dingseewhole/CI_LightGCN_master">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Graph Learning</span> <span>Causality &amp; Debiasing</span></p>
+        </li>
+        <li data-venue="TKDE">
+          <h3>GDSRec: Graph-Based Decentralized Collaborative Filtering for Social Recommendation</h3>
+          <p class="authors">Jiajia Chen, Xin Xin, Xianfeng Liang, <strong>Xiangnan He</strong> &amp; Jun Liu</p>
+          <p class="entry-meta">IEEE Transactions on Knowledge and Data Engineering (TKDE 2022)</p>
+          <p class="entry-links"><a href="papers/tkde22-graph-social-rec.pdf">PDF</a> <a href="https://github.com/MEICRS/GDSRec">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Graph Learning</span></p>
+        </li>
+        <li data-venue="TKDE">
+          <h3>CatGCN: Graph Convolutional Networks with Categorical Node Features</h3>
+          <p class="authors">Weijian Chen, Fuli Feng, Qifan Wang, <strong>Xiangnan He</strong>, Chonggang Song, Guohui Ling &amp; Yongdong Zhang</p>
+          <p class="entry-meta">IEEE Transactions on Knowledge and Data Engineering (TKDE 2022)</p>
+          <p class="entry-links"><a href="papers/tkde22-CatGCN.pdf">PDF</a> <a href="https://github.com/TachiChan/CatGCN">Code</a></p>
+          <p class="entry-topics"><span>Graph Learning</span></p>
+        </li>
+        <li data-venue="IJIS">
+          <h3>Exploring Lottery Ticket Hypothesis in Media Recommender Systems</h3>
+          <p class="authors">Yanfang Wang, Yongduo Sui, Xiang Wang, Zhenguang Liu &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">International Journal of Intelligent Systems (IJIS 2022) · Corresponding author</p>
+          <p class="entry-links"><a href="https://arxiv.org/pdf/2108.00944.pdf">PDF</a> <a href="https://github.com/wangyf6891/LTH-MRS">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span></p>
+        </li>
+        <li data-venue="FOCS">
+          <h3>Graph Convolution Machine for Context-aware Recommender System</h3>
+          <p class="authors">Jiancan Wu, <strong>Xiangnan He</strong>*, Xiang Wang, Qifan Wang, Weijian Chen, Jianxun Lian &amp; Xing Xie</p>
+          <p class="entry-meta">Frontiers of Computer Science (FOCS 2022) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/focs22-gcm.pdf">PDF</a> <a href="https://github.com/wujcan/GCM">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Graph Learning</span></p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="publication-year" data-year="2021" aria-labelledby="year-2021">
+      <h2 id="year-2021">2021</h2>
+      <ul class="entry-list">
+        <li data-venue="AI Open">
+          <h3>Advances and Challenges in Conversational Recommender Systems: A Survey</h3>
+          <p class="authors">Chongming Gao, Wenqiang Lei, <strong>Xiangnan He</strong>, Maarten de Rijke &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">AI Open</p>
+          <p class="entry-links"><a href="papers/CRS-survey-2021.pdf">PDF</a> <a href="slides/sigir20-tutorial-CRS-slides.pdf">Slides</a></p>
+          <p class="entry-topics"><span>Recommendation</span></p>
+        </li>
+        <li data-venue="NeurIPS">
+          <h3>Towards Multi-Grained Explainability for Graph Neural Networks</h3>
+          <p class="authors">Xiang Wang, Yingxin Wu, An Zhang, <strong>Xiangnan He</strong>* &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">NeurIPS 2021 (Full, Accept rate: 26%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/nips21-explain-gnn.pdf">PDF</a> <a href="https://github.com/Wuyxin/ReFine">Code</a> <a href="slides/neurips21-refine-slides.pdf">Slides</a></p>
+          <p class="entry-topics"><span>Graph Learning</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="CIKM">
+          <h3>DisenKGAT: Knowledge Graph Embedding with Disentangled Graph Attention Network</h3>
+          <p class="authors">Junkang Wu, Wentao Shi, Xuezhi Cao, Jiawei Chen, Wenqiang Lei, Fuzheng Zhang, Wei Wu &amp; <strong>Xiangnan He</strong></p>
+          <p class="entry-meta">CIKM 2021 (Full, Accept rate: 21.3%)</p>
+          <p class="entry-links"><a href="https://arxiv.org/pdf/2108.09628.pdf">PDF</a> <a href="https://github.com/junkangwu/DisenKGAT">Code</a> <a href="slides/cikm21-DisenKGAT-slides.pptx">Slides</a></p>
+          <p class="entry-topics"><span>Graph Learning</span></p>
+        </li>
+        <li data-venue="CIKM">
+          <h3>A Deep Learning Framework for Self-evolving Hierarchical Community Detection</h3>
+          <p class="authors">Daizong Ding, Mi Zhang, Hanrui Wang, Xudong Pan, Min Yang &amp; <strong>Xiangnan He</strong></p>
+          <p class="entry-meta">CIKM 2021 (Full, Accept rate: 21.3%)</p>
+          <p class="entry-links"><a href="papers/cikm21-deep-community.pdf">PDF</a> <a href="slides/cikm21-deep-community-slides.pdf">Slides</a></p>
+          <p class="entry-topics"><span>Graph Learning</span> <span>Machine Learning</span></p>
+        </li>
+        <li data-venue="ACM MM">
+          <h3>Selective Dependency Aggregation for Action Classification</h3>
+          <p class="authors">Yi Tan, Yanbin Hao, <strong>Xiangnan He</strong>, Yinwei Wei &amp; Xun Yang</p>
+          <p class="entry-meta">MM 2021 (Full, Accept rate: 28%)</p>
+          <p class="entry-links"><a href="papers/mm21-SDA.pdf">PDF</a> <a href="https://github.com/ty-97/SDA">Code</a> <a href="slides/mm21-SDA-slides.pptx">Slides</a></p>
+          <p class="entry-topics"><span>Vision &amp; Multimodal AI</span></p>
+        </li>
+        <li data-venue="SIGIR">
+          <h3>Causal Intervention for Leveraging Popularity Bias in Recommendation</h3>
+          <p class="authors">Yang Zhang, Fuli Feng*, <strong>Xiangnan He</strong>*, Tianxin Wei, Chonggang Song, Guohui Ling &amp; Yongdong Zhang</p>
+          <p class="entry-meta">SIGIR 2021 (Full, Accept rate: 21%) · Corresponding author · <span class="distinction">Best Paper Honorable Mention</span></p>
+          <p class="entry-links"><a href="papers/sigir21-PDA.pdf">PDF</a> <a href="https://github.com/zyang1580/PDA">Code</a> <a href="slides/sigir21-PDA-slides.pdf">Slides</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Causality &amp; Debiasing</span></p>
+        </li>
+        <li data-venue="SIGIR">
+          <h3>AutoDebias: Learning to Debias for Recommendation</h3>
+          <p class="authors">Jiawei Chen, Hande Dong, Yang Qiu, <strong>Xiangnan He</strong>*, Xin Xin, Liang Chen, Guli Lin &amp; Keping Yang</p>
+          <p class="entry-meta">SIGIR 2021 (Full, Accept rate: 21%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/sigir21-AutoDebias.pdf">PDF</a> <a href="https://github.com/DongHande/AutoDebias">Code</a> <a href="slides/sigir21-AutoDebias-slides.pdf">Slides</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Causality &amp; Debiasing</span></p>
+        </li>
+        <li data-venue="SIGIR">
+          <h3>Self-supervised Graph Learning for Recommendation</h3>
+          <p class="authors">Jiancan Wu, Xiang Wang, Fuli Feng, <strong>Xiangnan He</strong>, Liang Chen, Jianxun Lian &amp; Xing Xie</p>
+          <p class="entry-meta">SIGIR 2021 (Full, Accept rate: 21%)</p>
+          <p class="entry-links"><a href="papers/sigir21-SGL.pdf">PDF</a> <a href="https://github.com/wujcan/SGL">Code</a> <a href="slides/sigir21-SGL-slides.pdf">Slides</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Graph Learning</span></p>
+        </li>
+        <li data-venue="SIGIR">
+          <h3>Clicks can be Cheating: Counterfactual Recommendation for Mitigating Clickbait Issue</h3>
+          <p class="authors">Wenjie Wang, Fuli Feng, <strong>Xiangnan He</strong>, Hanwang Zhang &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">SIGIR 2021 (Full, Accept rate: 21%)</p>
+          <p class="entry-links"><a href="papers/sigir21-clickbait.pdf">PDF</a> <a href="https://github.com/WenjieWWJ/Clickbait/">Code</a> <a href="slides/sigir21-Clickbait-slides.pdf">Slides</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Causality &amp; Debiasing</span></p>
+        </li>
+        <li data-venue="SIGIR">
+          <h3>Should Graph Convolution Trust Neighbors? A Simple Causal Inference Method</h3>
+          <p class="authors">Fuli Feng, Weiran Huang, Xin Xin, <strong>Xiangnan He</strong>, Tat-Seng Chua &amp; Qifan Wang</p>
+          <p class="entry-meta">SIGIR 2021 (Full, Accept rate: 21%)</p>
+          <p class="entry-links"><a href="papers/sigir21-graph-causal.pdf">PDF</a> <a href="https://github.com/fulifeng/CGI">Code</a> <a href="slides/sigir21-InterGCN-slides.pdf">Slides</a></p>
+          <p class="entry-topics"><span>Graph Learning</span> <span>Causality &amp; Debiasing</span></p>
+        </li>
+        <li data-venue="KDD">
+          <h3>Model-Agnostic Counterfactual Reasoning for Eliminating Popularity Bias in Recommender System</h3>
+          <p class="authors">Tianxin Wei, Fuli Feng*, Jiawei Chen, Ziwei Wu, Jinfeng Yi &amp; <strong>Xiangnan He</strong>*</p>
+          <p class="entry-meta">KDD 2021 (Full, Accept rate: 15.4%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/kdd21-macr.pdf">PDF</a> <a href="https://github.com/weitianxin/MACR">Code</a> <a href="slides/kdd21-MACR-slides.pptx">Slides</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Causality &amp; Debiasing</span></p>
+        </li>
+        <li data-venue="KDD">
+          <h3>Deconfounded Recommendation for Alleviating Bias Amplification</h3>
+          <p class="authors">Wenjie Wang, Fuli Feng, <strong>Xiangnan He</strong>, Xiang Wang &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">KDD 2021 (Full, Accept rate: 15.4%)</p>
+          <p class="entry-links"><a href="papers/kdd21-deconfounded-rec.pdf">PDF</a> <a href="https://github.com/WenjieWWJ/DecRS">Code</a> <a href="slides/kdd21-DecRS-slides.pdf">Slides</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Causality &amp; Debiasing</span></p>
+        </li>
+        <li data-venue="WWW">
+          <h3>On the Equivalence of Decoupled Graph Convolution Network and Label Propagation</h3>
+          <p class="authors">Hande Dong, Jiawei Chen, Fuli Feng, <strong>Xiangnan He</strong>, Shuxian Bi, Zhaolin Ding &amp; Peng Cui</p>
+          <p class="entry-meta">WWW 2021 (Full, Accept rate: 20.6%)</p>
+          <p class="entry-links"><a href="papers/www21-PTA.pdf">PDF</a> <a href="https://github.com/DongHande/PT_propagation_then_training">Code</a> <a href="slides/www21-PTA-slides.pptx">Slides</a></p>
+          <p class="entry-topics"><span>Graph Learning</span></p>
+        </li>
+        <li data-venue="WWW">
+          <h3>Disentangling User Interest and Conformity for Recommendation with Causal Embedding</h3>
+          <p class="authors">Yu Zheng, Chen Gao, Xiang Li, <strong>Xiangnan He</strong>, Yong Li &amp; Depeng Jin</p>
+          <p class="entry-meta">WWW 2021 (Full, Accept rate: 20.6%)</p>
+          <p class="entry-links"><a href="papers/www21-DICE.pdf">PDF</a> <a href="https://github.com/tsinghua-fib-lab/DICE">Code</a> <a href="slides/www21-DICE-slides.pdf">Slides</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Causality &amp; Debiasing</span></p>
+        </li>
+        <li data-venue="WWW">
+          <h3>Learning Intents behind Interactions with Knowledge Graph for Recommendation</h3>
+          <p class="authors">Xiang Wang, Tinglin Huang, Dingxian Wang, Yancheng Yuan, Zhenguang Liu, <strong>Xiangnan He</strong>* &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">WWW 2021 (Full, Accept rate: 20.6%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/www21-kgin.pdf">PDF</a> <a href="https://github.com/huangtinglin/Knowledge_Graph_based_Intent_Network">Code</a> <a href="slides/www21-kgin-slides.pdf">Slides</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Graph Learning</span></p>
+        </li>
+        <li data-venue="WSDM">
+          <h3>Denoising Implicit Feedback for Recommendation</h3>
+          <p class="authors">Wenjie Wang, Fuli Feng, <strong>Xiangnan He</strong>, Liqiang Nie &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">WSDM 2021 (Full, Accept rate: 18.6%)</p>
+          <p class="entry-links"><a href="papers/WSDM_2021_ADT.pdf">PDF</a> <a href="https://github.com/WenjieWWJ/DenoisingRec">Code</a> <a href="slides/wsdm21-ADT-slides.pdf">Slides</a></p>
+          <p class="entry-topics"><span>Recommendation</span></p>
+        </li>
+        <li data-venue="TOIS">
+          <h3>Seamlessly Unifying Attributes and Items: Conversational Recommendation for Cold-Start Users</h3>
+          <p class="authors">Shijun Li, Wenqiang Lei, Qingyun Wu, <strong>Xiangnan He</strong>, Peng Jiang &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">ACM Transactions on Information Systems (TOIS 2021)</p>
+          <p class="entry-links"><a href="papers/TOIS2021_ConTS.pdf">PDF</a></p>
+          <p class="entry-topics"><span>Recommendation</span></p>
+        </li>
+        <li data-venue="TKDE">
+          <h3>Cross-GCN: Enhancing Graph Convolutional Network with k-Order Feature Interactions</h3>
+          <p class="authors">Fuli Feng, <strong>Xiangnan He</strong>*, Hanwang Zhang &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">IEEE Transactions on Knowledge and Data Engineering (TKDE 2021) · Corresponding author</p>
+          <p class="entry-links"><a href="https://arxiv.org/abs/2003.02587">PDF</a> <a href="https://github.com/fulifeng/Cross-GCN">Code</a></p>
+          <p class="entry-topics"><span>Graph Learning</span></p>
+        </li>
+        <li data-venue="TKDE">
+          <h3>Adversarial Attack on Large Scale Graph</h3>
+          <p class="authors">Jintang Li, Tao Xie, Liang Chen, Fenfang Xie, <strong>Xiangnan He</strong> &amp; Zibin Zeng</p>
+          <p class="entry-meta">IEEE Transactions on Knowledge and Data Engineering (TKDE 2021)</p>
+          <p class="entry-links"><a href="https://arxiv.org/abs/2009.03488">PDF</a> <a href="https://github.com/EdisonLeeeee/GraphAdv">Code</a></p>
+          <p class="entry-topics"><span>Graph Learning</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="AI Open">
+          <h3>Structure-Enhanced Meta-Learning For Few-Shot Graph Classification</h3>
+          <p class="authors">Shunyu Jiang, Fuli Feng, Weijian Chen, Xiang Li &amp; <strong>Xiangnan He</strong></p>
+          <p class="entry-meta">AI Open</p>
+          <p class="entry-links"><a href="https://arxiv.org/pdf/2103.03547.pdf">PDF</a> <a href="https://github.com/jiangshunyu/SMF-GIN">Code</a></p>
+          <p class="entry-topics"><span>Graph Learning</span> <span>Machine Learning</span></p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="publication-year" data-year="2020" aria-labelledby="year-2020">
+      <h2 id="year-2020">2020</h2>
+      <ul class="entry-list">
+        <li data-venue="FNTIR">
+          <h3>Deep Learning for Matching in Search and Recommendation</h3>
+          <p class="authors">Jun Xu, <strong>Xiangnan He</strong> &amp; Hang Li</p>
+          <p class="entry-meta">Foundations and Trends in Information Retrieval (FNTIR 2020)</p>
+          <p class="entry-links"><a href="papers/fntir20-DL4Match.pdf">PDF</a> <a href="papers/sigir18-tutorial-deep-matching.pdf">Slides</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Search &amp; Retrieval</span></p>
+        </li>
+        <li data-venue="SIGIR">
+          <h3>LightGCN: Simplifying and Powering Graph Convolution Network for Recommendation</h3>
+          <p class="authors"><strong>Xiangnan He</strong>, Kuan Deng, Xiang Wang, Yan Li, Yongdong Zhang &amp; Meng Wang</p>
+          <p class="entry-meta">SIGIR 2020 (Full, Accept rate: 26%)</p>
+          <p class="entry-links"><a href="papers/sigir20-LightGCN.pdf">PDF</a> <a href="https://github.com/kuandeng/LightGCN">Code</a> <a href="slides/sigir20-slides-LightGCN.pdf">Slides</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Graph Learning</span></p>
+        </li>
+        <li data-venue="SIGIR">
+          <h3>How to Retrain Recommender System? A Sequential Meta-Learning Approach</h3>
+          <p class="authors">Yang Zhang, Fuli Feng, Chenxu Wang, <strong>Xiangnan He</strong>, Meng Wang, Yan Li &amp; Yongdong Zhang</p>
+          <p class="entry-meta">SIGIR 2020 (Full, Accept rate: 26%)</p>
+          <p class="entry-links"><a href="papers/sigir20-SML.pdf">PDF</a> <a href="https://github.com/zyang1580/SML">Code</a> <a href="slides/sigir20-SML-slides.pdf">Slides</a></p>
+          <p class="entry-topics"><span>Recommendation</span></p>
+        </li>
+        <li data-venue="SIGIR">
+          <h3>Bundle Recommendation with Graph Convolutional Networks</h3>
+          <p class="authors">Jianxin Chang, Chen Gao, <strong>Xiangnan He</strong>, Depeng Jin &amp; Yong Li</p>
+          <p class="entry-meta">SIGIR 2020 (Short) · <span class="distinction">Best Short Paper Honorable Mention</span></p>
+          <p class="entry-links"><a href="papers/sigir20-bundleRec.pdf">PDF</a> <a href="https://github.com/cjx0525/BGCN">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Graph Learning</span></p>
+        </li>
+        <li data-venue="SIGIR">
+          <h3>Parameter-Efficient Transfer from Sequential Behaviors for User Modeling and Recommendation</h3>
+          <p class="authors">Fajie Yuan, <strong>Xiangnan He</strong>, Alexandros Karatzoglou &amp; Liguang Zhang</p>
+          <p class="entry-meta">SIGIR 2020 (Full, Accept rate: 26%)</p>
+          <p class="entry-links"><a href="https://arxiv.org/pdf/2001.04253.pdf">PDF</a> <a href="https://github.com/fajieyuan/sigir2020_peterrec">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span></p>
+        </li>
+        <li data-venue="KDD">
+          <h3>Interactive Path Reasoning on Graph for Conversational Recommendation</h3>
+          <p class="authors">Wenqiang Lei, Gangyi Zhang, <strong>Xiangnan He</strong>*, Yisong Miao, Xiang Wang, Liang Chen &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">KDD 2020 (Full, Accept rate: 16.9%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/kdd20-graph-crs.pdf">PDF</a> <a href="https://cpr-conv-rec.github.io/">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Graph Learning</span></p>
+        </li>
+        <li data-venue="WSDM">
+          <h3>Estimation-Action-Reflection: Towards Deep Interaction Between Conversational and Recommender Systems</h3>
+          <p class="authors">Wenqiang Lei, <strong>Xiangnan He</strong>*, Yisong Miao, Qingyun Wu, Richang Hong, Min-Yen Kan &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">WSDM 2020 (Full, Accept rate: 15%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/wsdm20-EAR.pdf">PDF</a> <a href="slides/wsdm20-EAR-slides.pptx">Slides</a> <a href="https://ear-conv-rec.github.io/manual.html">Data &amp; Codes</a></p>
+          <p class="entry-topics"><span>Recommendation</span></p>
+        </li>
+        <li data-venue="WWW">
+          <h3>Reinforced Negative Sampling over Knowledge Graph for Recommendation</h3>
+          <p class="authors">Xiang Wang, Yaokun Xu, <strong>Xiangnan He</strong>, Yixin Cao, Weng Wang &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">WWW 2020 (Full, Accept rate: 19%)</p>
+          <p class="entry-links"><a href="papers/www20-KGPolicy.pdf">PDF</a> <a href="https://github.com/xiangwang1223/kgpolicy">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Graph Learning</span></p>
+        </li>
+        <li data-venue="WWW">
+          <h3>Future Data Helps Training: Modelling Future Contexts for Session-based Recommendation</h3>
+          <p class="authors">Fajie Yuan, <strong>Xiangnan He</strong>, Haochuan Jiang, Guibing Guo, Jian Xiong, Zhezhao Xu &amp; Xiong Yilin</p>
+          <p class="entry-meta">WWW 2020 (Full, Accept rate: 19%)</p>
+          <p class="entry-links"><a href="papers/www20-future-rec.pdf">PDF</a> <a href="https://github.com/fajieyuan/grec">Code</a> <a href="https://fajieyuan.github.io/papers/grecwww2020.pdf">Slides</a></p>
+          <p class="entry-topics"><span>Recommendation</span></p>
+        </li>
+        <li data-venue="IJCAI">
+          <h3>Bilinear Graph Neural Network with Neighbor Interactions</h3>
+          <p class="authors">Hongmin Zhu, Fuli Feng, <strong>Xiangnan He</strong>, Xiang Wang, Yan Li, Kai Zheng &amp; Yongdong Zhang</p>
+          <p class="entry-meta">IJCAI 2020 (Full, Accept rate: 12.6%)</p>
+          <p class="entry-links"><a href="https://arxiv.org/abs/2002.03575">PDF</a> <a href="https://github.com/zhuhm1996/bgnn">Code</a></p>
+          <p class="entry-topics"><span>Graph Learning</span></p>
+        </li>
+        <li data-venue="AAAI">
+          <h3>Improving the Robustness of Wasserstein Embedding by Adversarial PAC-Bayesian Learning</h3>
+          <p class="authors">Daizong Ding, Mi Zhang, Xudong Pan, Min Yang &amp; <strong>Xiangnan He</strong></p>
+          <p class="entry-meta">AAAI 2020 (Full, Accept rate: 20.6%)</p>
+          <p class="entry-links"><a href="papers/aaai20-adversarial-embedding.pdf">PDF</a></p>
+          <p class="entry-topics"><span>Machine Learning</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="TKDE">
+          <h3>Graph Adversarial Training: Dynamically Regularizing Based on Graph Structure</h3>
+          <p class="authors">Fuli Feng, <strong>Xiangnan He</strong>*, Jie Tang &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">IEEE Transactions on Knowledge and Data Engineering (TKDE 2020) · Corresponding author</p>
+          <p class="entry-links"><a href="https://arxiv.org/abs/1902.08226">PDF</a> <a href="https://github.com/fulifeng/GraphAT">Code</a></p>
+          <p class="entry-topics"><span>Graph Learning</span> <span>Trustworthy AI</span></p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="publication-year" data-year="2019" aria-labelledby="year-2019">
+      <h2 id="year-2019">2019</h2>
+      <ul class="entry-list">
+        <li data-venue="SIGIR">
+          <h3>Neural Graph Collaborative Filtering</h3>
+          <p class="authors">Xiang Wang, <strong>Xiangnan He</strong>*, Meng Wang, Fuli Feng &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">SIGIR 2019 (Full, Accept rate: 20%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/sigir19-NGCF.pdf">PDF</a> <a href="slides/sigir19-ngcf-slides.pdf">Slides</a> <a href="https://github.com/xiangwang1223/neural_graph_collaborative_filtering">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Graph Learning</span></p>
+        </li>
+        <li data-venue="SIGIR">
+          <h3>Relational Collaborative Filtering: Modeling Multiple Item Relations for Recommendation</h3>
+          <p class="authors">Xin Xin, <strong>Xiangnan He</strong>*, Yongfeng Zhang, Yongdong Zhang &amp; Joemon Jose</p>
+          <p class="entry-meta">SIGIR 2019 (Full, Accept rate: 20%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/sigir19-RCF.pdf">PDF</a> <a href="slides/sigir19-rcf-slides.pptx">Slides</a> <a href="https://github.com/XinGla/RCF">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span></p>
+        </li>
+        <li data-venue="KDD">
+          <h3>KGAT: Knowledge Graph Attention Network for Recommendation</h3>
+          <p class="authors">Xiang Wang, <strong>Xiangnan He</strong>*, Yixin Cao, Meng Liu &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">KDD 2019 (Full, Accept rate: 14.2%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/kdd19-KGAT.pdf">PDF</a> <a href="https://github.com/xiangwang1223/knowledge_graph_attention_network">Code</a> <a href="slides/kdd19-KGAT-poster.pdf">Poster</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Graph Learning</span></p>
+        </li>
+        <li data-venue="KDD">
+          <h3>λOpt: Learn to Regularize Recommender Models in Finer Levels</h3>
+          <p class="authors">Yihong Chen, Bei Chen, <strong>Xiangnan He</strong>, Chen Gao, Yong Li, Jian-Guang Lou &amp; Yue Wang</p>
+          <p class="entry-meta">KDD 2019 (Full Oral, Accept rate: 9.2%)</p>
+          <p class="entry-links"><a href="papers/kdd19-lambdaOpt.pdf">PDF</a> <a href="https://github.com/LaceyChen17/lambda-opt">Code</a> <a href="slides/kdd19-lambdaOpt-slides.pdf">Slides</a> <a href="slides/kdd19-lambdaOpt-poster.pdf">Poster</a></p>
+          <p class="entry-topics"><span>Recommendation</span></p>
+        </li>
+        <li data-venue="KDD">
+          <h3>Modeling Extreme Events in Time Series Prediction</h3>
+          <p class="authors">Daizong Ding, Mi Zhang, Xudong Pan, Min Yang &amp; <strong>Xiangnan He</strong></p>
+          <p class="entry-meta">KDD 2019 (Full Oral, Accept rate: 9.2%)</p>
+          <p class="entry-links"><a href="papers/kdd19-timeseries.pdf">PDF</a> <a href="slides/kdd19-timeseries-slides.pdf">Slides</a> <a href="slides/kdd19-timeseries-poster.pdf">Poster</a></p>
+          <p class="entry-topics"><span>Machine Learning</span></p>
+        </li>
+        <li data-venue="IJCAI">
+          <h3>Semi-supervised User Profiling with Heterogeneous Graph Attention Networks</h3>
+          <p class="authors">Weijian Chen, Yulong Gu, Zhaochun Ren*, <strong>Xiangnan He</strong>*, Hongtao Xie, Tong Guo, Dawei Yin &amp; Yongdong Zhang</p>
+          <p class="entry-meta">IJCAI 2019 (Full, Accept rate: 17.9%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/ijcai19-user-profiling.pdf">PDF</a> <a href="https://github.com/TachiChan/IJCAI2019_HGAT">Code</a> <a href="slides/ijcai19-user-profiling.pptx">Slides</a></p>
+          <p class="entry-topics"><span>Graph Learning</span></p>
+        </li>
+        <li data-venue="WWW">
+          <h3>Unifying Knowledge Graph Learning and Recommendation: Towards a Better Understanding of User Preference</h3>
+          <p class="authors">Yixin Cao, Xiang Wang, <strong>Xiangnan He</strong>*, Zikun Hu &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">WWW 2019 (Full, Accept rate: 18%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/www19-KGRec.pdf">PDF</a> <a href="https://github.com/TaoMiner/joint-kg-recommender">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Graph Learning</span></p>
+        </li>
+        <li data-venue="AAAI">
+          <h3>Explainable Reasoning over Knowledge Graph Paths for Recommendation</h3>
+          <p class="authors">Xiang Wang, Dingxian Wang, Canran Xu, <strong>Xiangnan He</strong>, Yixin Cao &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">AAAI 2019 (Full, Accept rate: 16.2%)</p>
+          <p class="entry-links"><a href="https://arxiv.org/pdf/1811.04540.pdf">PDF</a> <a href="https://github.com/eBay/KPRN">Code</a> <a href="slides/aaai19-KGRec.pptx">Slides</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Graph Learning</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="WSDM">
+          <h3>A Simple Convolutional Generative Network for Next-item Recommendation</h3>
+          <p class="authors">Fajie Yuan, Alexandros Karatzoglou, Ioannis Arapakis, Joemon M. Jose &amp; <strong>Xiangnan He</strong></p>
+          <p class="entry-meta">WSDM 2019 (Full, Accept rate: 16.4%)</p>
+          <p class="entry-links"><a href="https://arxiv.org/pdf/1808.05163.pdf">PDF</a> <a href="https://github.com/fajieyuan/nextitnet">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span></p>
+        </li>
+        <li data-venue="TNNLS">
+          <h3>Fast Matrix Factorization with Non-Uniform Weights on Missing Data</h3>
+          <p class="authors"><strong>Xiangnan He</strong>, Jinhui Tang, Xiaoyu Du, Richang Hong, Tongwei Ren &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">IEEE Transactions on Neural Networks and Learning Systems (TNNLS 2019, IF=7.982)</p>
+          <p class="entry-links"><a href="https://arxiv.org/pdf/1811.04411v2.pdf">PDF</a> <a href="https://github.com/duxy-me/ext-als">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span></p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="publication-year" data-year="2018" aria-labelledby="year-2018">
+      <h2 id="year-2018">2018</h2>
+      <ul class="entry-list">
+        <li data-venue="SIGIR">
+          <h3>Adversarial Personalized Ranking for Recommendation</h3>
+          <p class="authors"><strong>Xiangnan He</strong>, Zhankui He, Xiaoyu Du &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">SIGIR 2018 (Full, Accept rate: 21%)</p>
+          <p class="entry-links"><a href="papers/sigir18-adversarial-ranking.pdf">PDF</a> <a href="https://github.com/hexiangnan/adversarial_personalized_ranking">Code</a> <a href="slides/sigir18-adversarial-ranking.pptx">Slides</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="ACM MM">
+          <h3>Knowledge-aware Multimodal Dialog Systems</h3>
+          <p class="authors">Lizi Liao, Yunshan Ma, <strong>Xiangnan He</strong>, Richang Hong &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">MM 2018 (Full, oral, Accept rate: 8.5%) · <span class="distinction">Best Paper Final List</span></p>
+          <p class="entry-links"><a href="papers/mm18-multimodal-dialog.pdf">PDF</a> <a href="slides/mm18-multimodal-dialog-slides.pdf">Slides</a></p>
+          <p class="entry-topics"><span>Vision &amp; Multimodal AI</span></p>
+        </li>
+        <li data-venue="WWW">
+          <h3>Aesthetic-based Clothing Recommendation</h3>
+          <p class="authors">Wenhui Yu, Huidi Zhang, <strong>Xiangnan He</strong>, Xu Chen, Li Xiong &amp; Zheng Qin</p>
+          <p class="entry-meta">WWW 2018 (Accept rate: 14.8%) · <span class="distinction">Best Paper Award Honorable Mention</span></p>
+          <p class="entry-links"><a href="papers/www18-clothing-rec.pdf">PDF</a> <a href="slides/www18-aesthetic-clothing-recsys.pptx">Slides</a> <a href="https://github.com/Wenhui-Yu/DCFA">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Vision &amp; Multimodal AI</span></p>
+        </li>
+        <li data-venue="WWW">
+          <h3>TEM: Tree-enhanced Embedding Model for Explainable Recommendation</h3>
+          <p class="authors">Xiang Wang, <strong>Xiangnan He</strong>*, Fuli Feng, Liqiang Nie &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">WWW 2018 (Accept rate: 14.8%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/www18-tem.pdf">PDF</a> <a href="slides/www18-tree-embedding-recsys.pdf">Slides</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="WWW">
+          <h3>Learning on Partial-Order Hypergraphs</h3>
+          <p class="authors">Fuli Feng, <strong>Xiangnan He</strong>*, Yiqun Liu, Liqiang Nie &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">WWW 2018 (Accept rate: 14.8%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/www18-hypergraph.pdf">PDF</a> <a href="https://github.com/hennande/Partial_Order_Hypergraph">Code</a> <a href="slides/www18-hypergraph-learning.pdf">Slides</a></p>
+          <p class="entry-topics"><span>Graph Learning</span></p>
+        </li>
+        <li data-venue="WWW">
+          <h3>An Improved Sampler for Bayesian Personalized Ranking by Leveraging View Data</h3>
+          <p class="authors">Jingtao Ding, Fuli Feng, <strong>Xiangnan He</strong>, Guanghui Yu, Yong Li &amp; Depeng Jin</p>
+          <p class="entry-meta">WWW 2018 (Poster) · <span class="distinction">Best Poster Award</span></p>
+          <p class="entry-links"><a href="papers/www18-improvedBPR.pdf">PDF</a> <a href="https://github.com/hexiangnan/BPR">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span></p>
+        </li>
+        <li data-venue="ACL">
+          <h3>Sequicity: Simplifying Task-oriented Dialogue Systems with Single Sequence-to-Sequence Architectures</h3>
+          <p class="authors">Wenqiang Lei, Xisen Jin, Min-Yen Kan, Zhaochun Ren, <strong>Xiangnan He</strong> &amp; Dawei Yin.</p>
+          <p class="entry-meta">ACL 2018 (Full)</p>
+          <p class="entry-links"><a href="papers/acl18-sequicity.pdf">PDF</a> <a href="https://github.com/WING-NUS/sequicity">Code</a> <a href="slides/acl18-sequicity.pdf">Slides</a></p>
+          <p class="entry-topics"><span>Machine Learning</span></p>
+        </li>
+        <li data-venue="TKDE">
+          <h3>Attributed Social Network Embedding</h3>
+          <p class="authors">Lizi Liao, <strong>Xiangnan He</strong>*, Hanwang Zhang, &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">IEEE Transactions on Knowledge and Data Engineering (TKDE) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/tkde18-attributed-network-embedding.pdf">PDF</a> <a href="https://github.com/lizi-git/Social-Network-Embedding">Code</a></p>
+          <p class="entry-topics"><span>Graph Learning</span></p>
+        </li>
+        <li data-venue="TKDE">
+          <h3>NAIS: Neural Attentive Item Similarity Model for Recommendation</h3>
+          <p class="authors"><strong>Xiangnan He</strong>, Zhankui He, Jingkuan Song, Zhenguang Liu, Yu-Gang Jiang, &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">IEEE Transactions on Knowledge and Data Engineering (TKDE)</p>
+          <p class="entry-links"><a href="papers/tkde18-neural-attentive-itemCF.pdf">PDF</a> <a href="https://github.com/AaronHeee/Neural-Attentive-Item-Similarity-Model">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span></p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="publication-year" data-year="2017" aria-labelledby="year-2017">
+      <h2 id="year-2017">2017</h2>
+      <ul class="entry-list">
+        <li data-venue="SIGIR">
+          <h3>Neural Factorization Machines for Sparse Predictive Analytics</h3>
+          <p class="authors"><strong>Xiangnan He</strong> &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">SIGIR 2017 (Accept rate: 22%)</p>
+          <p class="entry-links"><a href="papers/sigir17-nfm.pdf">PDF</a> <a href="https://github.com/hexiangnan/neural_factorization_machine">Code</a> <a href="papers/sigir17-nfm-slides.pdf">Slides</a></p>
+          <p class="entry-topics"><span>Machine Learning</span></p>
+        </li>
+        <li data-venue="SIGIR">
+          <h3>Item Silk Road: Recommending Items from Information Domains to Social Users</h3>
+          <p class="authors">Xiang Wang, <strong>Xiangnan He</strong>*, Liqiang Nie &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">SIGIR 2017 (Accept rate: 22%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/sigir17-SilkRoad.pdf">PDF</a> <a href="https://github.com/xiangwang1223/NSCR">Code</a> <a href="papers/sigir17-SilkRoad-slides.pdf">Slides</a></p>
+          <p class="entry-topics"><span>Recommendation</span></p>
+        </li>
+        <li data-venue="SIGIR">
+          <h3>Attentive Collaborative Filtering: Multimedia Recommendation with Item- and Component-level Attention</h3>
+          <p class="authors">Jingyuan Chen, Hanwang Zhang, <strong>Xiangnan He</strong>*, Liqiang Nie, Wei Liu &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">SIGIR 2017 (Accept rate: 22%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/sigir17-AttentiveCF.pdf">PDF</a> <a href="https://github.com/ChenJingyuan91/ACF">Code</a> <a href="papers/sigir17-AttentiveCF-slides.pdf">Slides</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Vision &amp; Multimodal AI</span></p>
+        </li>
+        <li data-venue="IJCAI">
+          <h3>Attentional Factorization Machines: Learning the Weight of Feature Interactions via Attention Networks</h3>
+          <p class="authors">Jun Xiao, Hao Ye, <strong>Xiangnan He</strong>*, Hanwang Zhang, Fei Wu &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">IJCAI 2017 (Accept rate: 26%) · Corresponding author</p>
+          <p class="entry-links"><a href="papers/ijcai17-afm.pdf">PDF</a> <a href="https://github.com/hexiangnan/attentional_factorization_machine">Code</a> <a href="papers/ijcai17-afm-slides.pdf">Slides</a></p>
+          <p class="entry-topics"><span>Machine Learning</span></p>
+        </li>
+        <li data-venue="WWW">
+          <h3>Neural Collaborative Filtering</h3>
+          <p class="authors"><strong>Xiangnan He</strong>, Lizi Liao, Hanwang Zhang, Liqiang Nie, Xia Hu &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">WWW 2017 (Accept rate: 17%)</p>
+          <p class="entry-links"><a href="papers/www17-ncf.pdf">PDF</a> <a href="https://github.com/hexiangnan/neural_collaborative_filtering">Code</a> <a href="papers/www17-NCF.pptx">Slides</a></p>
+          <p class="entry-topics"><span>Recommendation</span></p>
+        </li>
+        <li data-venue="WWW">
+          <h3>A Generic Coordinate Descent Framework for Learning from Implicit Feedback</h3>
+          <p class="authors">Immanuel Bayer*, <strong>Xiangnan He</strong>*, Bhargav Kanagal &amp; Steffen Rendle</p>
+          <p class="entry-meta">WWW 2017 (Accept rate: 17%) *Joint work at Google.</p>
+          <p class="entry-links"><a href="papers/www17_iCD.pdf">PDF</a></p>
+          <p class="entry-topics"><span>Recommendation</span></p>
+        </li>
+        <li data-venue="TKDE">
+          <h3>BiRank: Towards Ranking on Bipartite Graphs</h3>
+          <p class="authors"><strong>Xiangnan He</strong>, Ming Gao, Min-Yen Kan &amp; Dingxian Wang</p>
+          <p class="entry-meta">IEEE Transactions on Knowledge and Data Engineering (TKDE)</p>
+          <p class="entry-links"><a href="papers/tkde17-birank.pdf">PDF</a></p>
+          <p class="entry-topics"><span>Graph Learning</span></p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="publication-year" data-year="2016" aria-labelledby="year-2016">
+      <h2 id="year-2016">2016</h2>
+      <ul class="entry-list">
+        <li data-venue="SIGIR">
+          <h3>Fast Matrix Factorization for Online Recommendation with Implicit Feedback</h3>
+          <p class="authors"><strong>Xiangnan He</strong>, Hanwang Zhang, Min-Yen Kan &amp; Tat-Seng Chua</p>
+          <p class="entry-meta">SIGIR 2016. (Accept rate: 18%)</p>
+          <p class="entry-links"><a href="papers/sigir16-eals-cm.pdf">PDF</a> <a href="https://github.com/hexiangnan/sigir16-eals">Code</a> <a href="papers/sigir16-fastmf-slides.pdf">Slides</a></p>
+          <p class="entry-topics"><span>Recommendation</span></p>
+        </li>
+        <li data-venue="SIGIR">
+          <h3>Discrete Collaborative Filtering</h3>
+          <p class="authors">Hanwang Zhang, Fumin Shen, Wei Liu, <strong>Xiangnan He</strong>, Huanbo Luan &amp; Chua Tat-Seng</p>
+          <p class="entry-meta">SIGIR 2016. (Accept rate: 18%) · <span class="distinction">Best Paper Award Honorable Mention</span></p>
+          <p class="entry-links"><a href="papers/sigir16-dcf-cm.pdf">PDF</a> <a href="https://github.com/hanwangzhang/Discrete-Collaborative-Filtering">Code</a> <a href="papers/sigir16-dcf-slides.pdf">Slides</a></p>
+          <p class="entry-topics"><span>Recommendation</span></p>
+        </li>
+        <li data-venue="ACM MM">
+          <h3>Context-aware Image Tweets Modelling and Recommendation</h3>
+          <p class="authors">Tao Chen, <strong>Xiangnan He</strong> &amp; Min-Yen Kan</p>
+          <p class="entry-meta">MM 2016. (Accept rate: 20%)</p>
+          <p class="entry-links"><a href="papers/mm16-tweets-recsys.pdf">PDF</a> <a href="https://github.com/kite1988/famf">Code</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Vision &amp; Multimodal AI</span></p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="publication-year" data-year="2015" aria-labelledby="year-2015">
+      <h2 id="year-2015">2015</h2>
+      <ul class="entry-list">
+        <li data-venue="CIKM">
+          <h3>TriRank: Review-aware Explainable Recommendation by Modeling Aspects</h3>
+          <p class="authors"><strong>Xiangnan He</strong>, Tao Chen, Min-Yen Kan &amp; Xiao Chen</p>
+          <p class="entry-meta">CIKM 2015. (Accept rate: 18%)</p>
+          <p class="entry-links"><a href="papers/cikm15-trirank-cr.pdf">PDF</a> <a href="papers/cikm15-trirank-slides.pdf">Slides</a></p>
+          <p class="entry-topics"><span>Recommendation</span> <span>Trustworthy AI</span></p>
+        </li>
+        <li data-venue="AAAI">
+          <h3>Relating an Image Tweet’s Text and Images</h3>
+          <p class="authors">Tao Chen, Hany M. SalahEldeen, <strong>Xiangnan He</strong>, Min-Yen Kan &amp; Dongyuan Lu</p>
+          <p class="entry-meta">AAAI 2015. (Accept rate: 26.7%)</p>
+          <p class="entry-links"><a href="http://wing.comp.nus.edu.sg/publications/2015/AAAI15_Tao.pdf">PDF</a> <a href="https://github.com/kite1988/velda">Code</a></p>
+          <p class="entry-topics"><span>Vision &amp; Multimodal AI</span></p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="publication-year" data-year="2014" aria-labelledby="year-2014">
+      <h2 id="year-2014">2014</h2>
+      <ul class="entry-list">
+        <li data-venue="SIGIR">
+          <h3>Predicting the Popularity of Web 2.0 Items Based on User Comments</h3>
+          <p class="authors"><strong>Xiangnan He</strong>, Ming Gao, Min-Yen Kan, Yiqun Liu &amp; Kazunari Sugiyama</p>
+          <p class="entry-meta">SIGIR 2014. (Accept rate: 21%)</p>
+          <p class="entry-links"><a href="papers/sigir2014-he.pdf">PDF</a> <a href="papers/sigir2014-he-slides.pdf">Slides</a></p>
+          <p class="entry-topics"><span>Machine Learning</span></p>
+        </li>
+        <li data-venue="WWW">
+          <h3>Comment-based Multi-View Clustering of Web 2.0 Items</h3>
+          <p class="authors"><strong>Xiangnan He</strong>, Min-Yen Kan, Peichu Xie &amp; Xiao Chen</p>
+          <p class="entry-meta">WWW 2014. (Accept rate: 12.9%)</p>
+          <p class="entry-links"><a href="papers/www2014-he.pdf">PDF</a> <a href="papers/www2014-he-supplement.pdf">Supplement</a> <a href="papers/www2014-he-slides.pdf">Slides</a> <a href="https://github.com/hexiangnan/CoNMF">Code</a></p>
+          <p class="entry-topics"><span>Machine Learning</span></p>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+  <footer class="page site-footer">Xiangnan He · University of Science and Technology of China</footer>
+</body>
+</html>
